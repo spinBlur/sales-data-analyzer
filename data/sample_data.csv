@@ -1,0 +1,1001 @@
+order_id,order_date,customer_name,customer_email,product,category,quantity,unit_price,country
+1,,Emma Williams,user90@email.com,Laptop,Electronics,2,1405.64,India
+2,2023-01-04,Mike Lopez,user782@outlook.com,Headphones,Electronics,17,1077.09,India
+3,2023-11-18,Jennifer Garcia,invalid2@,Hard Drive,Electronics,25,736.02,Japan
+4,2023-12-26,Robert Johnson,user168@company.com,Memory Card,Audio,50,73.88,Japan
+5,2023-10-18,Lisa Brown,user470@yahoo.com,Monitor,Audio,38,730.37,Canada
+6,2023-01-25,Mike Hernandez,user395@company.com,Webcam,Storage,1,1770.73,France
+7,2023-05-31,Anna Smith,user513@mail.com,Mouse,Audio,39,331.48,Brazil
+8,2023-09-08,,user852@mail.com,Laptop,Accessories,6,1956.19,Brazil
+9,2023-09-01,Mike Jones,user952@email.com,Router,Accessories,43,1039.98,UK
+10,2023-01-11,Emma Martinez,user235@gmail.com,SSD,Electronics,32,1871.67,Australia
+11,2023-08-31,Emma Johnson,user479@mail.com,Memory Card,Audio,26,227.45,Germany
+12,2023-08-05,Anna Brown,user877@email.com,Memory Card,Storage,49,976.43,Germany
+13,2023-03-26,Tom Jones,user714@test.com,USB Cable,Audio,19,1474.12,USA
+14,2023-10-27,William Wilson,user872@yahoo.com,Mouse,Audio,37,1242.57,India
+15,2023-06-11,Emma Hernandez,user688@test.com,SSD,Electronics,,208.96,Brazil
+16,2023-06-28,William Brown,user721@outlook.com,Memory Card,Storage,,1330.14,Canada
+17,2023-10-11,David Martinez,user874@outlook.com,Hard Drive,Electronics,18,270.33,France
+18,2023-12-28,John Johnson,user559@gmail.com,Power Supply,Storage,20,1944.67,USA
+19,2023-05-08,Lisa Gonzalez,user768@yahoo.com,Monitor,Accessories,27,671.05,India
+20,2023-05-08,Michael Lopez,user228@yahoo.com,Webcam,Peripherals,15,802.95,France
+21,2023-05-23,James Miller,user29@gmail.com,Hard Drive,Accessories,3,1459.8,Japan
+22,2023-03-01,Mary Brown,invalid21@,USB Cable,Audio,43,1898.26,Japan
+23,2023-03-05,David Rodriguez,user303@email.com,Headphones,Audio,12,1100.4,USA
+24,2023-10-24,Lisa Davis,user813@mail.com,Memory Card,Electronics,40,1504.76,France
+25,2023-01-13,Anna Martinez,user645@email.com,Router,Computing,42,1722.28,UK
+26,2023-12-23,John Rodriguez,user821@company.com,USB Cable,Storage,29,1014.51,Brazil
+27,2023-09-01,Michael Brown,user497@test.com,Webcam,Electronics,22,285.36,Germany
+28,2023-04-20,Tom Garcia,user431@company.com,Power Supply,Audio,37,-327.64,India
+29,2023-08-03,Patricia Rodriguez,user280@company.com,Headphones,Peripherals,47,263.98,Australia
+30,2023-10-31,John Johnson,user52@outlook.com,Monitor,Computing,25,848.91,UK
+31,2023-01-27,Lisa Brown,user773@gmail.com,Monitor,Electronics,31,443.75,France
+32,2023-11-07,Patricia Johnson,user593@gmail.com,Power Supply,Audio,46,1662.84,Germany
+33,2023-12-17,Sarah Gonzalez,user439@test.com,USB Cable,Audio,32,1274.81,China
+34,2023-09-25,David Martinez,user447@mail.com,Hard Drive,Peripherals,6,1503.45,Australia
+35,2023-01-15,Lisa Williams,user287@email.com,Hard Drive,Storage,6,1114.8,Germany
+36,2023-09-09,John Johnson,user680@email.com,USB Cable,Storage,36,549.12,France
+37,2023-06-11,James Gonzalez,user284@test.com,USB Cable,Storage,13,611.51,Brazil
+38,2023-01-28,Patricia Williams,user13@email.com,Webcam,Computing,17,1646.01,India
+39,2023-12-18,Mike Gonzalez,user122@email.com,Power Supply,Storage,34,601.73,Australia
+40,2023-11-14,Patricia Johnson,user677@gmail.com,Keyboard,Storage,330,74.95,France
+41,2023-08-21,Emma Anderson,user824@yahoo.com,USB Cable,Accessories,10,622.15,Australia
+42,2023-08-28,Patricia Miller,user83@email.com,Headphones,Audio,6,1722.43,Australia
+43,2023-12-11,Mary Smith,user453@outlook.com,Power Supply,Computing,6,648.91,UK
+44,2023-12-22,Robert Miller,user323@outlook.com,Headphones,Storage,377,1041.69,Australia
+45,2023-01-27,James Williams,user125@gmail.com,Power Supply,Accessories,1,1984.59,UK
+46,2023-03-20,Patricia Jones,user484@yahoo.com,Keyboard,Computing,48,559.73,India
+47,2023-05-17,David Lopez,user502@mail.com,USB Cable,Computing,35,1740.51,Germany
+48,2023-07-30,Patricia Davis,user680@mail.com,Keyboard,Computing,38,1691.63,UK
+49,2023-03-15,Robert Williams,user639@test.com,Mouse,Peripherals,25,1776.0,China
+50,2023-02-05,Robert Anderson,user101@mail.com,Mouse,Computing,2,593.8,Japan
+51,2023-07-30,Michael Williams,user635@test.com,Power Supply,Accessories,30,-105.73,France
+52,2023-08-15,Mary Jones,user866@outlook.com,Headphones,Computing,23,597.51,India
+53,2023-12-18,John Anderson,user294@mail.com,Power Supply,Peripherals,17,1321.77,Canada
+54,2023-11-27,Michaelx Davis,user335@test.com,Monitor,Accessories,24,1662.64,France
+55,2023-06-01,Lisa Gonzalez,user990@yahoo.com,Router,Audio,36,37.7,Brazil
+56,2023-12-11,Tom Wilson,user483@gmail.com,USB Cable,Peripherals,5,1405.14,India
+57,2023-01-20,Anna Johnson,user465@outlook.com,Router,Audio,48,1313.29,China
+58,2023-05-24,Lisa Brown,user102@test.com,Memory Card,Peripherals,8,192.43,Germany
+59,2023-01-11,Lisa Brown,user850@mail.com,Power Supply,Accessories,50,15.64,Canada
+60,2023-03-31,Jennifer Smith,user603@outlook.com,,Peripherals,34,902.07,Japan
+61,2023-09-15,Mary Smith,user309@company.com,Laptop,Electronics,28,1820.3,UK
+62,2023-03-17,David Martinez,user612@email.com,USB Cable,Storage,8,1540.24,Germany
+63,2023-07-31,Anna Miller,user682@outlook.com,Keyboard,Audio,6,1480.2,Canada
+64,2023-10-15,Robert Johnson,user434@mail.com,Laptop,Peripherals,37,969.56,UK
+65,2023-02-28,Mary Brown,user839@email.com,Memory Card,Storage,45,1408.37,France
+66,2023-04-03,Mary Hernandez,user32@gmail.com,Monitor,Computing,24,1883.4,Australia
+67,2023-03-22,John Hernandez,user622@company.com,Monitor,Storage,19,1058.6,France
+405,2023-01-29,,user141@mail.com,SSD,Electronics,,766.61,Germany
+69,2023-07-01,Jenniferx Lopez,user590@company.com,Router,Audio,2,1895.75,China
+70,2023-02-15,Sarah Brown,invalid69@,Router,Peripherals,5,1024.8,Japan
+71,2023-11-27,Emma Johnson,user779@mail.com,Keyboard,Audio,49,1765.28,Australia
+72,2023-06-11,Sarah Davis,user58@outlook.com,Hard Drive,Computing,19,1712.03,Australia
+73,2023-10-25,Michael Lopez,user668@yahoo.com,Webcam,Storage,7,1964.95,UK
+74,2023-05-07,Anna Rodriguez,user290@company.com,SSD,Audio,42,1120.35,India
+75,2023-12-03,Mary Wilson,user939@outlook.com,Memory Card,Audio,46,759.59,Japan
+76,2023-12-17,Sarah Hernandez,invalid75@,Monitor,Peripherals,15,598.63,UK
+77,2023-09-27,Lisa Anderson,user167@yahoo.com,Power Supply,Accessories,24,893.96,France
+78,2023-04-30,David Gonzalez,user695@email.com,Webcam,Peripherals,27,1604.51,Canada
+79,2023-09-04,James Anderson,user292@gmail.com,Hard Drive,Computing,28,1635.24,Japan
+80,2023-07-22,Emma Miller,invalid79@,Router,Audio,3,1395.18,Canada
+81,2023-11-12,,user856@yahoo.com,Router,Storage,19,484.49,Australia
+82,2023-09-13,John Hernandez,user440@gmail.com,Monitor,Storage,6,1907.27,Brazil
+83,2023-10-11,Jenniferx Davis,user366@mail.com,Monitor,Audio,38,98.23,Brazil
+84,2023-12-17,Patricia Davis,invalid83@,Webcam,Electronics,13,627.05,India
+85,2023-05-10,Robert Brown,invalid84@,Hard Drive,Electronics,26,779.42,Canada
+86,2023-09-23,Sarah Lopez,user185@email.com,Mouse,Electronics,29,1382.63,Japan
+87,2023-06-30,Tom Jones,invalid86@,Headphones,Peripherals,11,1219.07,China
+69,2023-11-27,Tomx Martinez,user455@mail.com,Keyboard,Storage,18,1473.99,China
+89,2023-03-02,David Lopez,user939@company.com,Keyboard,Electronics,29,1935.45,Japan
+90,2023-10-09,William Jones,user654@yahoo.com,USB Cable,Accessories,9,728.18,Australia
+91,2023-10-10,William Johnson,user491@email.com,Headphones,Storage,42,1039.55,Canada
+92,2023-11-24,Michael Williams,invalid91@,Keyboard,Peripherals,46,1042.61,France
+93,2023-11-22,David Williams,user657@yahoo.com,Power Supply,Accessories,39,91.98,USA
+94,2023-10-23,Emma Gonzalez,invalid93@,USB Cable,Peripherals,16,601.89,UK
+95,2023-08-01,Emma Garcia,user752@mail.com,Headphones,Accessories,7,542.27,Germany
+96,2023-07-16,Tom Brown,user957@email.com,Monitor,Accessories,32,189.2,India
+97,2023-04-21,John Smith,user689@company.com,Laptop,Electronics,47,100.03,USA
+98,2023-10-11,Tom Rodriguez,user639@test.com,Keyboard,Electronics,22,297.09,Australia
+99,2023-01-24,Patricia Garcia,user915@email.com,Power Supply,Peripherals,48,1019.56,Brazil
+100,2023-06-03,John Garcia,user316@mail.com,Router,Audio,42,1159.49,USA
+101,2023-11-19,Michael Wilson,user587@test.com,Laptop,Computing,45,1226.84,China
+102,2023-02-01,James Brown,user386@outlook.com,Webcam,Storage,50,1609.27,France
+103,2023-05-07,David Brown,user722@yahoo.com,Webcam,Peripherals,47,1356.48,India
+104,2023-06-26,Michael Williams,user355@company.com,Router,Computing,18,283.17,Australia
+105,2023-01-26,James Brown,user735@company.com,Keyboard,Electronics,11,1758.02,China
+106,2023-05-28,Robert Smith,user548@test.com,Laptop,Accessories,3,995.81,France
+107,,Sarah Anderson,user557@email.com,Keyboard,Storage,8,1300.09,Canada
+346,2023-10-18,Emma Williams,user438@email.com,Headphones,Audio,31,528.96,Germany
+109,2023-06-18,Patrici Martinez,invalid108@,Hard Drive,Accessories,46,1281.04,France
+110,2023-03-10,Anna Lopez,user935@company.com,Memory Card,Accessories,39,899.03,Japan
+111,2023-02-01,William Rodriguez,user875@email.com,Memory Card,Accessories,33,272.57,India
+112,2023-08-25,Davidx Lopez,,Mouse,Electronics,35,147.35,China
+419,2023-03-11,Patricia Hernandez,user460@mail.com,Headphones,Computing,35,246.08,Brazil
+114,2023-04-25,Michael Smith,user435@email.com,Monitor,Accessories,13,234.56,India
+115,2023-01-09,Sarah Johnson,user894@gmail.com,Laptop,Computing,49,1012.75,France
+116,2023-10-22,Mary Gonzalez,user147@test.com,Headphones,Peripherals,38,1255.73,India
+117,2023-06-26,Robert Miller,user153@outlook.com,USB Cable,Computing,46,124.67,India
+118,2023-03-10,David Brown,user380@gmail.com,Monitor,Electronics,39,1611.25,Australia
+119,2023-09-03,William Garcia,user195@test.com,Webcam,Accessories,26,1553.27,India
+120,2023-06-07,James Anderson,user481@mail.com,Monitor,Peripherals,15,-228.88,Australia
+121,2023-03-20,Emma Miller,user967@test.com,Webcam,Audio,11,288.52,Brazil
+122,2023-10-05,Joh Rodriguez,user783@gmail.com,Memory Card,Accessories,14,1239.49,Australia
+123,2023-01-09,,invalid122@,Hard Drive,Storage,457,1820.45,UK
+124,2023-05-04,James Jones,user383@company.com,Monitor,Audio,6,1521.58,UK
+125,2023-09-01,John Lopez,user804@outlook.com,Mouse,Storage,45,102.66,UK
+126,2023-10-06,John Williams,user602@yahoo.com,Router,Computing,37,784.42,Brazil
+127,2023-03-13,Patricia Lopez,user101@company.com,Mouse,Peripherals,39,68.96,France
+128,2023-04-27,Tom Miller,user791@email.com,Monitor,Audio,25,1481.91,Japan
+129,2023-06-07,Michael Jones,user571@email.com,Mouse,Electronics,39,776.62,France
+130,2023-10-14,Emma Martinez,user276@outlook.com,Keyboard,Electronics,20,510.88,Germany
+131,2023-11-12,Sarah Williams,user636@company.com,SSD,Computing,42,648.12,Germany
+132,2023-07-23,David Lopez,user249@outlook.com,Headphones,Peripherals,38,1537.56,USA
+133,2023-12-29,Michael Jones,user815@company.com,Keyboard,Audio,10,157.19,Australia
+134,2023-09-17,Jennifer Lopez,,Router,Storage,7,716.47,Australia
+661,2023-07-24,Lisa Gonzalez,,USB Cable,Audio,37,931.5,Australia
+136,2023-01-13,David Miller,user748@yahoo.com,SSD,Computing,23,1396.56,Japan
+137,2023-12-30,Jennifer Garcia,user759@yahoo.com,USB Cable,Accessories,30,377.06,India
+138,2023-04-12,Tomx Miller,user816@gmail.com,USB Cable,Accessories,8,1060.15,Japan
+139,2023-10-28,Lisa Wilson,user820@outlook.com,Power Supply,Electronics,16,1389.94,Brazil
+140,2023-10-22,Mike Davis,user178@email.com,Hard Drive,Accessories,40,29.07,Canada
+141,2023-10-15,Anna Miller,user501@yahoo.com,Laptop,Accessories,35,1135.64,China
+142,2023-02-28,James Wilson,user779@test.com,Monitor,Computing,49,74.14,France
+143,2023-08-13,Sarah Gonzalez,user706@outlook.com,Power Supply,Audio,14,1144.45,Brazil
+144,2023-06-15,David Jones,user922@test.com,Keyboard,Computing,42,506.86,Japan
+145,2023-12-13,Mike Martinez,user78@test.com,Mouse,Computing,24,1168.09,UK
+146,2023-12-07,Jennifer Johnson,user845@yahoo.com,SSD,Peripherals,37,1789.37,USA
+642,2023-08-24,,user468@gmail.com,Headphones,Accessories,42,1754.42,UK
+148,2023-07-10,Robert Williams,user774@yahoo.com,Mouse,Audio,5,1363.17,USA
+352,2023-08-05,Anna Johnson,user106@outlook.com,Hard Drive,Accessories,9,146.14,Australia
+666,2023-06-29,Robert Lopez,user881@yahoo.com,Mouse,Accessories,25,1584.24,Germany
+151,2023-10-11,Patricia Martinez,invalid150@,Hard Drive,Accessories,48,1569.77,Germany
+152,2023-09-13,Sarah Rodriguez,,SSD,Accessories,27,1527.82,UK
+70,,William Smith,user730@email.com,Headphones,Audio,35,626.71,Brazil
+154,2023-03-21,Tom Martinez,user68@outlook.com,Router,Accessories,28,119.51,Canada
+155,2023-12-26,,user530@mail.com,Hard Drive,Accessories,18,1800.8,Japan
+156,2023-02-02,Mary Hernandez,user512@mail.com,SSD,Accessories,37,1484.15,USA
+884,,Lisa Miller,user37@email.com,Router,Audio,16,549.8,UK
+158,2023-12-11,Mike Brown,user71@company.com,Hard Drive,Peripherals,24,614.78,Australia
+159,2023-09-10,Michael Brown,user155@gmail.com,Laptop,Accessories,45,12.91,India
+160,2023-02-23,Emma Miller,user729@outlook.com,Monitor,Storage,30,200.2,Canada
+161,2023-10-31,Tom Hernandez,user323@mail.com,Router,Peripherals,5,1542.59,UK
+162,2023-08-27,Sarah Rodriguez,user475@outlook.com,Mouse,Accessories,46,1673.49,Japan
+163,2023-07-02,John Hernandez,user975@company.com,USB Cable,Audio,7,33.79,Germany
+164,2023-07-10,Robert Johnson,user23@gmail.com,Memory Card,Computing,22,110.77,Australia
+165,2023-09-12,Robert Miller,user287@company.com,Laptop,Storage,19,963.27,UK
+166,2023-04-13,Michael Rodriguez,user20@company.com,SSD,Computing,37,367.83,Japan
+167,,David Smith,user599@yahoo.com,Mouse,Accessories,48,446.63,India
+168,2023-03-30,Mary Garcia,user29@test.com,Power Supply,Storage,32,85.55,USA
+169,2023-09-27,Lisa Anderson,user182@mail.com,SSD,Electronics,10,1722.73,UK
+170,2023-07-22,Lisa Jones,user448@mail.com,Webcam,Audio,36,1576.11,Germany
+171,2023-07-13,Patricia Jones,user972@email.com,Power Supply,Electronics,40,1874.01,Canada
+172,2023-06-27,Mike Hernandez,user655@test.com,Webcam,Electronics,5,1443.62,USA
+173,2023-03-27,Anna Anderson,user491@mail.com,Memory Card,Audio,3,1903.81,UK
+174,2023-03-24,James Anderson,user915@company.com,Headphones,Audio,11,1949.05,India
+175,2023-10-04,David Jones,user861@company.com,SSD,Electronics,43,203.0,Germany
+176,2023-02-11,Sarah Jones,user272@gmail.com,Headphones,Accessories,12,935.47,Germany
+177,2023-03-19,Robert Johnson,user995@mail.com,USB Cable,Electronics,27,1873.36,Australia
+178,2023-02-10,Jennife Lopez,user636@yahoo.com,Webcam,Accessories,14,852.52,India
+179,2023-03-17,David Garcia,invalid178@,Headphones,Storage,30,-156.8,Australia
+180,2023-08-01,Mary Martinez,user109@email.com,Hard Drive,Storage,17,1221.83,USA
+181,2023-11-13,Patrici Miller,user764@company.com,SSD,Electronics,20,1395.4,UK
+182,2023-06-03,Anna Gonzalez,user662@gmail.com,Monitor,Computing,24,326.36,France
+183,2023-09-26,John Williams,user256@gmail.com,SSD,Audio,30,256.51,USA
+184,2023-08-17,Jennifer Davis,user916@outlook.com,Router,Electronics,11,436.49,Germany
+185,2023-05-18,James Smith,user486@yahoo.com,Power Supply,Electronics,20,558.0,India
+186,2023-04-22,Robert Rodriguez,user524@test.com,SSD,Storage,20,679.2,France
+187,2023-05-14,William Hernandez,user922@gmail.com,Power Supply,Computing,47,598.25,India
+188,2023-10-26,Mary Wilson,user548@test.com,Memory Card,Peripherals,43,204.23,Canada
+189,2023-10-14,Mike Hernandez,user229@test.com,Headphones,Peripherals,30,1734.12,Australia
+190,2023-08-30,James Johnson,user56@mail.com,Keyboard,Accessories,30,368.91,UK
+191,2023-04-01,John Smith,user591@mail.com,Mouse,Accessories,26,19.29,Brazil
+192,2023-01-08,Michael Wilson,,,Audio,23,1011.64,France
+193,2023-06-02,Anna Lopez,user704@yahoo.com,Webcam,Peripherals,26,,Germany
+194,2023-01-12,Mike Johnson,invalid193@,Hard Drive,Storage,4,49.29,UK
+195,2023-10-08,Patricia Williams,invalid194@,Mouse,Audio,45,218.78,Australia
+196,2023-02-24,Mary Brown,user367@test.com,Keyboard,Electronics,45,15.45,UK
+197,2023-12-09,Sarah Gonzalez,user263@test.com,Hard Drive,Peripherals,12,726.83,Japan
+198,2023-01-24,,user337@outlook.com,Power Supply,Peripherals,22,1925.0,France
+199,2023-09-02,Robert Anderson,user61@mail.com,Headphones,Storage,29,723.61,USA
+200,2023-03-08,Anna Johnson,invalid199@,Laptop,Audio,48,1956.01,Japan
+201,2023-11-13,Robert Lopez,user395@yahoo.com,USB Cable,Storage,11,996.71,Canada
+202,2023-05-04,David Smith,user837@yahoo.com,Webcam,Storage,29,1493.03,USA
+203,2023-10-13,Jennifer Johnson,user912@email.com,Memory Card,Audio,4,670.63,Australia
+204,2023-07-06,Sarah Johnson,user850@test.com,Hard Drive,Storage,3,1645.46,India
+205,2023-04-07,Jennifer Miller,user347@gmail.com,Laptop,Audio,50,1182.74,Brazil
+206,2023-09-29,James Anderson,user800@yahoo.com,Keyboard,Audio,43,1013.18,India
+207,2023-12-21,David Miller,user137@yahoo.com,Router,Audio,36,1871.67,Germany
+208,2023-05-29,William Hernandez,user183@email.com,Memory Card,Peripherals,36,1337.64,India
+209,2023-10-01,Jennifer Miller,invalid208@,Memory Card,Electronics,11,301.39,USA
+210,2023-10-05,Jennifer Davis,user886@yahoo.com,USB Cable,Computing,45,1853.7,India
+211,2023-12-17,Jamesx Smith,user892@company.com,Memory Card,Audio,38,1554.53,Germany
+212,2023-12-16,Mike Lopez,user570@outlook.com,Power Supply,Peripherals,,89.48,Japan
+213,2023-11-17,Robert Jones,user803@test.com,Monitor,Accessories,11,192.97,Germany
+214,2023-06-19,Emma Gonzalez,user771@test.com,,Audio,42,1918.2,Japan
+215,2023-02-28,James Lopez,user384@email.com,Webcam,Computing,13,200.95,Brazil
+216,2023-04-18,Michael Brown,user551@mail.com,Router,Computing,48,-148.73,USA
+217,2023-05-09,Mary Wilson,user646@company.com,Laptop,Computing,42,1494.44,USA
+218,2023-09-15,Michael Hernandez,user449@company.com,Memory Card,Electronics,9,1700.44,France
+219,2023-12-13,Michael Wilson,user567@mail.com,Mouse,Electronics,,1894.49,France
+220,2023-06-26,William Hernandez,user632@mail.com,Mouse,Accessories,4,1988.68,China
+221,2023-12-10,Sarah Brown,user132@test.com,Mouse,Peripherals,21,1322.25,Australia
+222,2023-06-11,Mike Smith,user657@company.com,SSD,Accessories,31,617.89,Brazil
+223,2023-02-11,Jennifer Wilson,user908@test.com,Mouse,Electronics,38,433.39,USA
+224,2023-10-04,Michael Williams,user751@mail.com,Webcam,Storage,33,,Germany
+225,2023-11-11,Michael Rodriguez,user580@test.com,Keyboard,Audio,3,135.09,Japan
+226,2023-09-23,Lisa Miller,invalid225@,SSD,Electronics,18,1093.26,Canada
+227,2023-10-28,Jennifer Johnson,user529@company.com,SSD,Computing,1,339.56,UK
+228,2023-03-18,Lisa Martinez,user831@outlook.com,Webcam,Audio,11,494.9,Canada
+229,2023-11-19,William Martinez,user530@company.com,Power Supply,Audio,43,441.02,Australia
+230,2023-03-29,Tom Martinez,user639@test.com,Keyboard,Audio,39,777.07,UK
+536,2023-09-16,Jennifer Williams,user615@gmail.com,USB Cable,Storage,43,1656.77,India
+232,2023-01-23,Tom Brown,user359@email.com,Router,Storage,31,176.8,Australia
+233,2023-04-07,,invalid232@,USB Cable,Electronics,21,857.88,Australia
+234,2023-08-05,Mary Jones,user566@mail.com,Keyboard,Peripherals,20,802.28,Canada
+235,2023-04-28,Patricia Williams,user821@email.com,Memory Card,Audio,41,,UK
+236,2023-11-04,Sarah Jones,invalid235@,Headphones,Storage,39,358.79,China
+237,2023-12-03,James Jones,user716@yahoo.com,Memory Card,Electronics,11,804.87,India
+238,2023-01-08,Sarah Anderson,user937@email.com,Hard Drive,Accessories,26,820.2,UK
+239,2023-06-24,Michael Rodriguez,user589@outlook.com,Headphones,Storage,22,926.83,Australia
+240,2023-05-13,Robert Gonzalez,user324@company.com,USB Cable,Storage,,195.09,Japan
+241,2023-09-01,Emma Anderson,user953@yahoo.com,Monitor,Accessories,14,1674.31,Japan
+242,2023-02-10,Robert Davis,user44@mail.com,Power Supply,Peripherals,37,1968.95,Brazil
+243,2023-10-23,James Gonzalez,invalid242@,Memory Card,Accessories,34,33.52,Germany
+244,2023-07-05,David Williams,user628@outlook.com,Webcam,Computing,24,906.95,Australia
+245,2023-04-28,Patricia Jones,user201@yahoo.com,Router,Accessories,315,1700.29,Brazil
+246,2023-09-07,James Wilson,user62@yahoo.com,Webcam,Audio,17,1864.37,France
+247,2023-06-29,Mary Brown,user800@outlook.com,Memory Card,Storage,6,1267.11,Canada
+248,2023-06-22,Mary Martinez,invalid247@,SSD,Peripherals,39,895.35,Japan
+249,2023-08-19,Mik Wilson,user718@test.com,Keyboard,Computing,31,-305.46,UK
+250,2023-02-13,William Miller,user642@yahoo.com,Keyboard,Electronics,21,1743.09,France
+251,2023-12-24,Mary Martinez,user446@email.com,USB Cable,Peripherals,15,737.91,France
+252,,Michael Wilson,user705@company.com,Webcam,Peripherals,,470.12,USA
+253,2023-10-15,Emma Williams,user226@outlook.com,Memory Card,Accessories,40,576.51,Brazil
+254,2023-02-05,David Johnson,user638@company.com,Laptop,Accessories,12,258.83,China
+255,2023-03-19,,user805@mail.com,SSD,Computing,6,121.52,India
+256,2023-04-09,David Wilson,,Router,Accessories,16,-274.19,UK
+257,2023-08-31,David Anderson,invalid256@,USB Cable,Electronics,13,1336.72,UK
+258,2023-01-08,David Martinez,invalid257@,Router,Computing,50,191.89,Australia
+259,2023-11-17,Lisa Hernandez,user500@yahoo.com,USB Cable,Audio,29,-314.89,Canada
+260,2023-12-28,David Rodriguez,user357@outlook.com,Hard Drive,Storage,5,1640.64,Brazil
+261,,Tom Lopez,,Power Supply,Accessories,35,1369.62,Brazil
+262,2023-07-29,Sarah Johnson,user133@yahoo.com,Monitor,Electronics,37,984.92,Australia
+263,2023-07-07,Patrici Johnson,user853@gmail.com,Memory Card,Electronics,27,126.02,Australia
+264,2023-02-06,Sarah Brown,user545@company.com,USB Cable,Audio,12,1494.76,Australia
+265,2023-12-07,Sarah Williams,user674@yahoo.com,Power Supply,Computing,36,749.72,India
+266,2023-05-04,Emma Miller,user985@company.com,Headphones,Electronics,39,,Canada
+267,2023-06-03,Emma Wilson,user843@outlook.com,USB Cable,Storage,7,285.43,Japan
+268,2023-05-12,Sarah Martinez,user741@outlook.com,Keyboard,Computing,37,1288.09,USA
+269,2023-02-10,William Gonzalez,user953@mail.com,Monitor,Audio,1,117.71,Brazil
+553,2023-06-17,Emma Williams,user457@mail.com,USB Cable,Electronics,26,956.95,USA
+271,2023-07-24,Michael Lopez,user500@company.com,Monitor,Storage,16,865.83,Australia
+272,2023-08-05,Emma Garcia,user174@outlook.com,Webcam,Storage,15,1517.89,UK
+273,2023-11-14,Jennifer Wilson,,Mouse,Peripherals,207,1097.38,France
+274,2023-03-14,Robert Smith,user262@yahoo.com,Monitor,Audio,42,1324.14,Japan
+275,,Robert Miller,user102@outlook.com,Power Supply,Storage,30,89.11,Brazil
+276,2023-03-22,,user310@yahoo.com,USB Cable,Peripherals,25,68.64,Brazil
+277,2023-06-24,Robert Williams,user628@mail.com,Monitor,Computing,20,1089.05,Germany
+278,2023-12-17,Jennifer Williams,user139@company.com,Keyboard,Audio,21,1441.69,Canada
+279,2023-01-16,William Miller,user842@test.com,Hard Drive,Accessories,12,1237.72,Australia
+280,2023-04-29,John Garcia,user867@email.com,Memory Card,Peripherals,31,74.14,USA
+281,2023-04-24,Emma Gonzalez,user450@mail.com,Router,Peripherals,28,1473.31,India
+282,2023-10-20,James Hernandez,user463@company.com,Laptop,Accessories,48,1532.67,USA
+283,2023-06-05,David Davis,user707@email.com,Webcam,Audio,8,1789.71,Brazil
+284,2023-08-19,Anna Martinez,user93@outlook.com,Memory Card,Audio,8,1271.8,UK
+285,2023-09-19,Mike Miller,user344@email.com,Keyboard,Accessories,46,1463.02,China
+286,2023-03-09,John Martinez,,Webcam,Storage,32,956.67,India
+287,2023-01-04,James Jones,user51@yahoo.com,Memory Card,Peripherals,43,668.91,UK
+427,2023-03-24,Mary Hernandez,user182@company.com,SSD,Electronics,24,1519.3,Brazil
+289,2023-03-04,David Garcia,user627@gmail.com,Router,Audio,47,1972.69,France
+290,2023-05-13,Mary Garcia,user747@test.com,Keyboard,Storage,13,,USA
+291,2023-04-17,Tomx Miller,user656@yahoo.com,Hard Drive,Electronics,21,673.23,India
+292,2023-01-15,Emma Garcia,user486@mail.com,Keyboard,Computing,35,1630.19,USA
+293,2023-12-14,James Smith,user910@mail.com,Keyboard,Peripherals,25,1146.25,India
+294,2023-06-07,Lisax Lopez,user463@mail.com,Monitor,Storage,3,893.11,USA
+295,2023-03-20,William Davis,user147@mail.com,USB Cable,Audio,3,1049.47,USA
+296,2023-11-01,Lisa Davis,user764@outlook.com,Hard Drive,Audio,13,1547.85,UK
+297,2023-02-28,,user212@email.com,SSD,Peripherals,19,629.64,Japan
+298,2023-01-15,Robert Smith,user184@test.com,Power Supply,Audio,40,404.31,Brazil
+299,2023-08-27,Sarah Wilson,user318@test.com,Webcam,Computing,40,374.87,Japan
+300,2023-08-21,Sarah Davis,user290@mail.com,Power Supply,Accessories,46,1302.41,France
+301,2023-07-31,Emma Rodriguez,invalid300@,Router,Storage,37,479.95,UK
+302,2023-09-07,Mary Davis,user316@company.com,Mouse,Audio,25,132.35,Germany
+303,2023-11-22,Michael Williams,user631@email.com,Monitor,Audio,44,875.11,Japan
+304,2023-11-10,Tom Wilson,user563@gmail.com,,Storage,19,1407.42,India
+305,2023-07-27,James Brown,user394@mail.com,Headphones,Accessories,9,41.26,China
+306,2023-03-11,Robert Gonzalez,user619@company.com,Webcam,Storage,25,1213.1,Australia
+307,2023-12-31,Tom Anderson,user582@company.com,Mouse,Storage,10,1720.11,France
+308,2023-11-09,Anna Hernandez,invalid307@,Power Supply,Peripherals,35,1030.2,China
+309,2023-06-30,Michael Jones,,Router,Peripherals,4,1149.99,France
+310,2023-05-27,Mike Rodriguez,user631@outlook.com,Hard Drive,Electronics,38,745.84,Canada
+311,2023-09-06,Jame Wilson,user842@yahoo.com,Headphones,Computing,41,1685.25,USA
+312,2023-03-01,Anna Miller,user945@email.com,Memory Card,Audio,34,-45.66,China
+313,2023-09-29,John Johnson,user443@email.com,Hard Drive,Peripherals,17,1548.57,Germany
+314,2023-04-10,Robert Lopez,invalid313@,,Electronics,7,1453.25,France
+315,,Mary Hernandez,user125@test.com,Mouse,Storage,42,1793.04,Canada
+316,2023-02-08,William Jones,user789@outlook.com,Mouse,Peripherals,22,1627.47,Canada
+317,2023-04-13,Mike Hernandez,user224@email.com,Webcam,Audio,5,897.31,China
+318,2023-01-20,David Williams,user528@test.com,Webcam,Computing,50,459.44,India
+319,2023-09-04,James Anderson,user57@test.com,Memory Card,Electronics,22,1535.35,Germany
+320,2023-07-16,David Lopez,user499@gmail.com,Webcam,Audio,2,983.57,UK
+321,2023-09-13,Jennifer Gonzalez,invalid320@,Router,Electronics,42,1359.37,Brazil
+322,2023-02-06,Mike Davis,user47@yahoo.com,Keyboard,Electronics,20,1226.34,Australia
+323,2023-02-28,Michael Martinez,user831@mail.com,Memory Card,Computing,37,1929.74,Germany
+324,2023-06-21,David Williams,user169@company.com,Power Supply,Electronics,41,41.1,China
+325,,Patricia Hernandez,user812@mail.com,Keyboard,Accessories,29,1224.97,USA
+326,2023-11-10,Robert Wilson,invalid325@,Mouse,Storage,49,933.79,Germany
+327,2023-03-18,William Davis,user56@test.com,Monitor,Computing,49,114.39,Brazil
+328,2023-09-06,Sarah Anderson,user430@yahoo.com,SSD,Accessories,7,407.91,Germany
+329,2023-01-28,Mike Brown,user140@company.com,Memory Card,Peripherals,9,568.4,UK
+330,2023-03-29,Emma Anderson,user976@email.com,Power Supply,Storage,34,1187.25,China
+331,2023-05-07,Tom Martinez,user936@email.com,Headphones,Electronics,50,794.7,UK
+332,2023-10-13,Patricia Lopez,user245@test.com,Laptop,Computing,30,58.58,China
+333,2023-12-27,Michael Wilson,user882@test.com,Router,Peripherals,49,1089.45,Germany
+334,2023-06-21,John Rodriguez,user114@company.com,Power Supply,Electronics,36,1549.42,Canada
+335,2023-02-28,Patricia Gonzalez,user763@mail.com,SSD,Peripherals,4,977.59,Brazil
+336,2023-09-30,James Anderson,user969@test.com,Mouse,Accessories,6,1916.93,UK
+337,2023-12-23,Mike Wilson,invalid336@,Memory Card,Storage,27,590.12,UK
+822,2023-09-24,Tom Martinez,user608@test.com,USB Cable,Computing,20,973.64,France
+339,2023-06-30,Mike Martinez,user997@yahoo.com,Router,Audio,8,261.68,France
+340,2023-12-29,Lisa Garcia,user547@outlook.com,Laptop,Computing,30,1940.6,Brazil
+341,2023-12-28,William Jones,user683@yahoo.com,Router,Computing,31,1106.41,France
+633,2023-08-17,Lisa Smith,user801@mail.com,Laptop,Electronics,43,794.9,China
+343,2023-01-29,Lisa Miller,user382@gmail.com,SSD,Peripherals,6,1485.64,India
+344,2023-08-06,Tom Williams,user311@company.com,USB Cable,Peripherals,49,-186.99,France
+345,2023-12-30,William Williams,user503@gmail.com,Hard Drive,Storage,30,316.51,France
+346,2023-08-30,Robert Anderson,user661@yahoo.com,Hard Drive,Computing,48,877.78,France
+347,2023-12-22,Lisa Rodriguez,,Power Supply,Electronics,45,552.61,India
+348,2023-01-25,James Hernandez,user188@mail.com,Keyboard,Storage,44,1398.96,Japan
+349,2023-03-15,,user497@company.com,Keyboard,Electronics,13,1382.41,Brazil
+350,2023-12-26,Sarah Miller,user946@gmail.com,Hard Drive,Audio,39,352.69,France
+835,2023-03-07,Mike Lopez,user81@company.com,Mouse,Electronics,28,1588.18,Brazil
+352,2023-05-10,Davidx Hernandez,user602@yahoo.com,SSD,Electronics,18,329.51,Brazil
+353,2023-09-16,Sarah Wilson,,Monitor,Peripherals,1,435.89,Brazil
+354,2023-12-24,Anna Hernandez,user389@company.com,Monitor,Computing,8,996.67,Japan
+355,2023-01-21,Anna Johnson,user704@mail.com,USB Cable,Computing,13,1606.85,Japan
+356,2023-09-09,Tom Davis,user405@company.com,Mouse,Audio,5,408.52,India
+357,2023-09-13,Patricia Gonzalez,user660@company.com,Memory Card,Storage,33,224.99,France
+358,2023-03-10,Patricia Smith,invalid357@,Power Supply,Audio,40,1505.7,China
+359,2023-12-05,James Jones,user19@mail.com,Headphones,Electronics,25,-413.33,France
+360,2023-08-09,Patricia Miller,user676@email.com,Power Supply,Computing,33,1186.18,India
+361,2023-05-26,Joh Martinez,user28@mail.com,SSD,Computing,23,496.02,Germany
+362,2023-12-19,David Johnson,,Webcam,Audio,27,1180.1,Japan
+363,2023-10-21,Anna Johnson,user831@mail.com,Keyboard,Storage,13,1576.43,Brazil
+364,2023-06-02,Tom Gonzalez,user865@email.com,SSD,Peripherals,31,162.56,France
+365,2023-12-06,Emma Miller,user782@email.com,Laptop,Audio,37,1649.58,China
+366,2023-11-11,William Miller,invalid365@,Webcam,Accessories,49,644.12,UK
+367,2023-05-17,Robert Williams,user117@yahoo.com,Monitor,Peripherals,28,411.96,France
+368,2023-05-23,Mike Hernandez,user21@gmail.com,Mouse,Peripherals,27,1772.58,India
+369,2023-03-13,Mary Lopez,user595@mail.com,Hard Drive,Computing,8,1666.34,India
+370,2023-08-05,Sarah Williams,user884@email.com,USB Cable,Peripherals,35,1927.0,Canada
+371,2023-06-07,Willia Martinez,invalid370@,Memory Card,Accessories,41,1626.38,UK
+372,2023-08-15,William Miller,user959@mail.com,Hard Drive,Accessories,29,1535.81,India
+373,2023-02-11,Anna Davis,user433@mail.com,Keyboard,Audio,27,1478.19,China
+374,2023-11-25,Robert Davis,user644@outlook.com,Mouse,Electronics,50,1695.45,India
+375,2023-09-02,Mike Jones,user289@yahoo.com,SSD,Accessories,37,1846.99,Australia
+376,2023-08-25,Patricia Wilson,user267@yahoo.com,SSD,Accessories,46,1857.29,China
+377,2023-04-08,Jennifer Gonzalez,user442@mail.com,Monitor,Peripherals,12,587.48,France
+378,2023-05-08,Robert Hernandez,,SSD,Audio,25,519.89,UK
+379,2023-05-01,Lisa Martinez,user767@mail.com,Hard Drive,Storage,26,1785.53,USA
+380,2023-09-15,Lisa Anderson,user444@yahoo.com,SSD,Electronics,18,573.02,France
+381,2023-05-16,Tom Anderson,user973@yahoo.com,Memory Card,Audio,10,945.79,Canada
+382,2023-09-11,Lisa Lopez,user738@mail.com,SSD,Electronics,11,1130.86,Australia
+383,2023-01-03,Mary Williams,user694@gmail.com,Laptop,Peripherals,26,221.08,Japan
+384,2023-12-29,Anna Hernandez,invalid383@,Memory Card,Storage,47,1596.1,Canada
+385,2023-11-26,Michael Smith,user95@company.com,Monitor,Computing,11,1297.86,Canada
+386,2023-08-10,William Jones,user99@mail.com,Monitor,Computing,18,1515.42,Japan
+387,2023-08-07,James Garcia,user731@yahoo.com,USB Cable,Audio,30,960.45,Canada
+388,2023-06-03,James Miller,invalid387@,Mouse,Storage,43,717.36,Australia
+389,2023-02-28,Anna Williams,invalid388@,Router,Peripherals,49,537.5,Canada
+390,2023-11-06,Robert Johnson,,Laptop,Accessories,26,1207.76,China
+391,2023-11-12,Robert Lopez,user139@gmail.com,Laptop,Audio,14,491.14,Brazil
+392,2023-08-26,Tom Smith,user456@company.com,Webcam,Storage,26,-191.1,India
+393,2023-10-24,Jamesx Jones,user958@test.com,Webcam,Accessories,28,543.02,India
+394,2023-11-15,Lisa Davis,,Monitor,Computing,15,1844.25,China
+395,2023-12-31,Tom Wilson,user484@mail.com,Keyboard,Storage,6,406.97,Australia
+396,2023-09-10,Emmax Rodriguez,user163@yahoo.com,USB Cable,Electronics,8,455.95,France
+397,2023-01-24,James Jones,user619@test.com,Laptop,Computing,49,1225.04,UK
+398,2023-02-23,Sarah Wilson,user726@company.com,Webcam,Audio,24,1698.7,China
+399,2023-01-04,Michael Davis,user382@test.com,SSD,Audio,49,284.61,India
+400,2023-08-23,James Gonzalez,user789@gmail.com,USB Cable,Electronics,50,1520.79,Canada
+401,2023-11-20,Michael Hernandez,user908@test.com,Hard Drive,Audio,1,1224.7,Canada
+402,2023-04-16,Mary Gonzalez,user832@mail.com,Monitor,Peripherals,25,260.75,Brazil
+403,2023-10-10,Lisa Gonzalez,,USB Cable,Storage,20,229.78,USA
+404,2023-09-17,John Gonzalez,user755@gmail.com,Monitor,Audio,41,475.34,France
+405,2023-10-21,Patricia Miller,user597@yahoo.com,SSD,Computing,27,1778.13,China
+406,2023-12-13,Mary Rodriguez,user511@test.com,Webcam,Audio,27,262.98,China
+407,2023-09-28,Emma Davis,user379@gmail.com,Headphones,Electronics,3,616.8,Japan
+408,2023-03-15,Mar Miller,user839@test.com,Mouse,Storage,27,910.23,Japan
+409,2023-11-07,Mike Rodriguez,user153@mail.com,Mouse,Storage,15,101.18,China
+410,2023-03-26,Mary Hernandez,user127@test.com,Monitor,Storage,37,1010.25,USA
+411,2023-04-03,David Gonzalez,user594@company.com,USB Cable,Storage,32,-285.86,India
+541,2023-05-12,Sarah Rodriguez,user92@yahoo.com,Headphones,Audio,21,603.07,UK
+413,2023-06-15,Jennifer Anderson,user601@yahoo.com,USB Cable,Computing,21,973.5,India
+414,2023-01-10,Mary Hernandez,user129@outlook.com,Webcam,Electronics,10,1566.23,Brazil
+415,2023-10-12,John Wilson,user996@yahoo.com,,Computing,44,1268.09,Australia
+416,2023-03-24,Mary Johnson,user144@test.com,Hard Drive,Computing,21,1273.99,China
+417,2023-06-14,Anna Martinez,user945@gmail.com,Laptop,Electronics,45,1080.88,UK
+418,2023-12-10,Sarah Garcia,user397@yahoo.com,Router,Electronics,13,49.37,France
+419,2023-04-09,Mary Hernandez,user506@outlook.com,Webcam,Audio,13,230.78,France
+420,2023-10-10,Patricia Martinez,user603@yahoo.com,Keyboard,Peripherals,34,1696.86,USA
+421,2023-09-30,Robert Rodriguez,,Memory Card,Audio,28,252.22,Brazil
+422,2023-01-23,Emma Smith,user6@company.com,Mouse,Storage,15,158.14,Germany
+423,2023-02-02,Sarah Smith,user642@outlook.com,Monitor,Electronics,4,481.12,UK
+424,2023-02-18,Mary Johnson,invalid423@,Router,Electronics,29,869.36,UK
+425,2023-05-31,Tom Johnson,user807@test.com,Webcam,Computing,40,1875.79,USA
+426,2023-04-09,John Martinez,user927@email.com,USB Cable,Peripherals,40,1596.08,USA
+427,2023-09-20,Michael Garcia,user151@company.com,SSD,Peripherals,400,482.4,Brazil
+428,2023-04-11,Robert Anderson,user488@test.com,Webcam,Storage,37,843.2,Canada
+429,2023-01-22,William Smith,user219@yahoo.com,SSD,Audio,1,69.74,UK
+430,2023-11-20,Michaelx Garcia,user907@outlook.com,SSD,Storage,12,51.78,Canada
+431,2023-02-26,Emma Jones,user176@email.com,Power Supply,Computing,10,387.39,Brazil
+432,2023-11-03,Robert Brown,user875@email.com,Keyboard,Peripherals,18,1937.08,China
+433,2023-08-29,Mary Johnson,user770@email.com,USB Cable,Computing,34,994.64,France
+434,2023-10-26,Emma Brown,user224@outlook.com,Headphones,Storage,17,177.22,China
+435,2023-01-22,Mary Garcia,user824@company.com,Headphones,Electronics,42,596.09,Brazil
+436,2023-05-22,Sarah Johnson,,Monitor,Audio,50,1414.23,Canada
+437,2023-10-06,John Gonzalez,user414@company.com,Memory Card,Electronics,49,462.88,Germany
+438,2023-10-10,Patricia Wilson,user193@company.com,Router,Computing,36,1748.76,France
+439,,Jennifer Garcia,user414@mail.com,USB Cable,Peripherals,116,1905.75,Japan
+440,2023-11-08,Tom Miller,user193@company.com,Power Supply,Computing,11,73.8,Australia
+441,2023-02-05,Tom Jones,user466@gmail.com,Laptop,Accessories,26,1077.54,China
+442,2023-04-16,Emma Jones,user619@email.com,Power Supply,Accessories,18,897.01,India
+443,2023-06-18,William Davis,user295@test.com,Webcam,Peripherals,20,1701.19,India
+444,2023-08-10,William Hernandez,user969@gmail.com,Keyboard,Peripherals,43,1447.59,Germany
+445,2023-10-11,Lisa Johnson,user420@company.com,Monitor,Storage,427,768.5,India
+446,2023-01-06,Patricia Anderson,user473@gmail.com,Memory Card,Accessories,31,349.47,USA
+447,2023-03-05,Tom Williams,user158@company.com,Monitor,Audio,14,1273.23,Brazil
+448,2023-02-22,David Davis,,Monitor,Accessories,6,,USA
+449,2023-04-09,Sarah Brown,user681@yahoo.com,Laptop,Computing,21,422.17,Brazil
+450,2023-04-29,Lisa Garcia,user399@yahoo.com,Mouse,Audio,24,828.08,Australia
+451,2023-12-31,William Wilson,user333@test.com,Memory Card,Audio,49,1704.59,China
+452,,Anna Miller,user722@gmail.com,Power Supply,Electronics,49,283.74,China
+453,2023-04-15,Emma Anderson,user899@outlook.com,SSD,Audio,27,57.15,Japan
+454,2023-01-28,Robert Brown,user894@company.com,Keyboard,Computing,32,1272.39,Canada
+455,2023-03-30,Jennifer Gonzalez,invalid454@,Hard Drive,Accessories,12,1157.08,Germany
+456,2023-02-10,Lisa Miller,user625@test.com,Keyboard,Computing,6,1194.41,Canada
+457,2023-07-14,Anna Jones,invalid456@,Webcam,Accessories,1,754.77,India
+458,2023-07-11,David Hernandez,user944@gmail.com,Power Supply,Accessories,17,703.67,China
+459,2023-01-30,William Miller,invalid458@,Memory Card,Audio,42,1889.09,Canada
+460,2023-12-06,John Johnson,user408@test.com,Mouse,Storage,11,611.42,Brazil
+461,2023-06-07,Michael Anderson,user587@mail.com,Keyboard,Peripherals,26,-417.48,China
+72,2023-08-02,Robert Jones,user721@yahoo.com,Keyboard,Storage,14,373.63,Germany
+463,2023-07-29,William Martinez,invalid462@,Mouse,Peripherals,220,210.61,USA
+464,2023-12-07,John Johnson,user533@mail.com,Webcam,Computing,22,1998.9,Germany
+465,2023-07-13,Lisa Wilson,user716@company.com,Keyboard,Electronics,18,504.59,China
+466,2023-09-01,Rober Brown,user649@outlook.com,Router,Peripherals,32,171.92,India
+467,2023-09-01,Jennifer Lopez,user200@test.com,USB Cable,Storage,3,609.68,Brazil
+468,2023-08-17,Anna Hernandez,user967@test.com,Mouse,Computing,267,448.55,France
+469,2023-12-10,Mike Anderson,user709@outlook.com,Power Supply,Storage,46,1311.3,Brazil
+470,2023-04-30,Sarah Jones,user960@yahoo.com,Mouse,Storage,25,-469.68,Brazil
+471,2023-08-05,Lisa Gonzalez,user617@email.com,Headphones,Electronics,10,445.62,China
+472,2023-12-07,Jenniferx Lopez,user281@mail.com,Webcam,Audio,46,1622.32,Canada
+473,2023-04-26,John Anderson,user402@outlook.com,Memory Card,Accessories,22,703.13,India
+474,2023-05-25,William Brown,user332@mail.com,Laptop,Audio,37,589.25,Canada
+475,2023-04-11,John Garcia,user880@yahoo.com,Headphones,Audio,7,1890.68,UK
+476,2023-10-31,Mike Hernandez,user407@company.com,Power Supply,Accessories,45,188.33,China
+477,2023-05-21,Annax Garcia,user931@email.com,Power Supply,Storage,45,370.38,China
+478,2023-06-02,Sarah Garcia,user190@company.com,Laptop,Computing,34,1173.6,UK
+479,2023-12-04,Mike Wilson,user820@outlook.com,Keyboard,Storage,36,178.37,UK
+480,2023-10-06,Robert Smith,user927@mail.com,USB Cable,Computing,21,710.71,Brazil
+481,2023-12-06,Emma Smith,user981@yahoo.com,Monitor,Storage,40,528.74,Canada
+482,2023-05-11,Patricia Williams,user649@test.com,Router,Peripherals,33,315.45,India
+483,2023-05-07,Sarah Rodriguez,invalid482@,SSD,Peripherals,15,1959.18,Germany
+484,2023-03-05,Patricia Anderson,user542@outlook.com,Hard Drive,Storage,4,785.23,Japan
+485,2023-09-30,William Wilson,user704@email.com,Memory Card,Accessories,18,1949.25,Germany
+486,2023-08-23,Lisa Gonzalez,user534@test.com,Monitor,Peripherals,20,189.38,UK
+487,2023-02-17,John Johnson,user896@gmail.com,Headphones,Audio,31,1356.78,Brazil
+488,2023-11-12,Jenniferx Lopez,user757@test.com,USB Cable,Audio,11,1051.8,Germany
+489,2023-03-10,John Miller,user347@test.com,USB Cable,Electronics,17,1142.0,Germany
+490,2023-11-26,William Smith,user59@outlook.com,,Computing,1,810.12,USA
+491,2023-02-13,William Williams,invalid490@,Hard Drive,Accessories,24,1624.97,UK
+492,2023-08-13,Lisa Lopez,user204@gmail.com,Laptop,Accessories,3,963.8,France
+493,2023-09-11,Patricia Williams,user514@test.com,Headphones,Accessories,2,37.16,Germany
+494,2023-08-08,Patricia Smith,user780@company.com,Keyboard,Audio,50,1404.9,India
+495,2023-02-22,James Martinez,user650@yahoo.com,Keyboard,Computing,10,190.96,USA
+496,2023-12-25,Emma Brown,user660@gmail.com,Hard Drive,Peripherals,27,371.69,USA
+497,2023-04-19,David Anderson,user504@outlook.com,Mouse,Electronics,50,1485.17,Japan
+498,2023-11-06,Robert Jones,user134@test.com,Mouse,Electronics,42,897.08,UK
+499,2023-06-25,Anna Gonzalez,invalid498@,USB Cable,Audio,36,902.48,UK
+500,2023-08-03,Jame Gonzalez,user47@email.com,Router,Accessories,44,159.22,China
+501,2023-07-19,David Brown,user714@gmail.com,USB Cable,Computing,17,1419.43,Brazil
+502,2023-10-01,John Hernandez,user277@mail.com,Memory Card,Accessories,8,,Japan
+503,2023-06-16,Patricia Anderson,user627@outlook.com,Laptop,Audio,15,519.41,USA
+504,2023-10-26,Patricia Lopez,user650@email.com,Webcam,Accessories,41,319.73,Germany
+505,2023-03-17,Sarah Davis,user194@email.com,Router,Accessories,183,1377.86,Germany
+506,2023-05-06,Robert Miller,user828@gmail.com,Headphones,Computing,49,273.04,UK
+507,2023-11-04,,user109@email.com,SSD,Audio,49,334.66,Japan
+508,2023-10-06,Robert Rodriguez,user304@gmail.com,Headphones,Accessories,,776.91,Japan
+509,2023-12-17,William Lopez,user113@yahoo.com,Hard Drive,Peripherals,24,1792.22,Australia
+510,2023-06-21,Robert Miller,user838@outlook.com,Mouse,Peripherals,17,161.98,USA
+511,2023-12-02,Mike Miller,user835@gmail.com,Headphones,Audio,9,645.44,India
+512,2023-11-05,Lisa Williams,user429@email.com,USB Cable,Computing,25,1058.62,Germany
+513,2023-01-02,Jennifer Smith,user113@gmail.com,SSD,Accessories,36,492.57,Germany
+514,2023-12-23,To Lopez,user679@email.com,Power Supply,Accessories,6,-92.78,India
+515,2023-03-13,Patricia Jones,user661@test.com,,Electronics,3,329.09,India
+516,2023-08-21,Jennifer Jones,user434@yahoo.com,Mouse,Storage,48,445.62,Canada
+517,2023-11-06,Jennifer Lopez,user848@company.com,SSD,Audio,7,1694.75,USA
+518,2023-02-24,Mary Smith,user654@gmail.com,Mouse,Storage,31,1887.58,USA
+519,2023-07-23,Lisa Gonzalez,user691@gmail.com,Router,Storage,10,959.14,USA
+520,2023-08-26,Robert Johnson,user698@test.com,Router,Accessories,47,1539.59,China
+521,2023-07-04,Tom Smith,user214@email.com,Keyboard,Storage,1,1098.8,UK
+522,2023-03-28,Mike Johnson,user184@test.com,Hard Drive,Computing,29,256.69,Australia
+523,2023-05-27,Jennifer Martinez,user866@email.com,SSD,Electronics,17,94.92,USA
+524,2023-10-15,,user163@email.com,Mouse,Accessories,6,1074.88,China
+525,2023-02-25,William Miller,user325@outlook.com,Webcam,Accessories,18,1897.58,Canada
+526,2023-01-17,Michael Miller,user485@yahoo.com,Laptop,Audio,12,816.09,France
+527,2023-08-03,Robert Anderson,user924@company.com,Hard Drive,Accessories,31,329.77,India
+528,2023-07-19,James Gonzalez,user593@email.com,Memory Card,Audio,21,,China
+529,2023-06-12,Robert Miller,user966@mail.com,Memory Card,Computing,3,846.15,Brazil
+530,2023-04-21,Emma Hernandez,,Laptop,Peripherals,8,917.43,India
+531,2023-08-07,Michael Garcia,user182@email.com,USB Cable,Computing,45,1407.16,UK
+532,2023-02-23,John Martinez,user639@email.com,Webcam,Storage,19,1555.99,Brazil
+533,2023-08-29,Lisa Gonzalez,user721@mail.com,Laptop,Peripherals,18,1678.58,India
+534,,Joh Smith,user760@email.com,Keyboard,Storage,26,1658.81,Australia
+535,2023-07-19,Mike Miller,user102@test.com,USB Cable,Electronics,49,1110.28,Japan
+536,2023-08-12,,user633@test.com,Mouse,Storage,9,1557.4,Canada
+537,2023-06-02,Jennifer Brown,user267@test.com,Mouse,Accessories,38,1855.13,UK
+538,2023-04-03,Anna Wilson,user503@mail.com,Mouse,Computing,44,1270.77,China
+539,2023-01-06,Robert Martinez,user352@outlook.com,Power Supply,Storage,48,1216.16,Brazil
+525,2023-04-21,Sarah Anderson,user746@test.com,Hard Drive,Peripherals,23,939.42,China
+541,2023-04-09,Emma Hernandez,user106@email.com,Power Supply,Peripherals,47,853.24,France
+542,2023-11-07,Emma Martinez,user461@yahoo.com,USB Cable,Peripherals,42,802.63,UK
+543,2023-04-06,Sarah Brown,user126@gmail.com,Laptop,Audio,21,777.33,Australia
+544,2023-10-15,Mary Anderson,user662@company.com,Headphones,Peripherals,4,1980.62,India
+545,2023-11-04,Tom Brown,user877@email.com,Webcam,Peripherals,3,87.85,USA
+546,2023-08-01,David Garcia,user321@company.com,Headphones,Peripherals,42,754.07,Australia
+547,2023-01-06,Lisa Wilson,user196@test.com,SSD,Storage,4,230.5,France
+548,2023-11-10,Tom Jones,user123@yahoo.com,Keyboard,Storage,27,1048.31,Germany
+549,2023-05-24,Patricia Davis,user85@outlook.com,Monitor,Audio,45,129.93,USA
+550,2023-07-17,Sarah Garcia,user880@outlook.com,Hard Drive,Audio,33,1834.23,India
+551,2023-09-20,Tom Brown,user975@mail.com,Mouse,Accessories,8,382.19,USA
+552,2023-06-30,William Rodriguez,user515@company.com,Laptop,Computing,42,395.92,Germany
+553,2023-09-29,James Miller,user114@yahoo.com,Laptop,Storage,7,1402.03,India
+554,2023-12-21,Emma Williams,user611@outlook.com,Mouse,Accessories,31,1378.99,Canada
+555,2023-04-06,Anna Williams,user22@yahoo.com,Mouse,Accessories,39,12.0,Germany
+556,2023-01-09,David Wilson,user794@gmail.com,Router,Peripherals,35,734.94,USA
+557,2023-06-20,Michael Hernandez,user116@outlook.com,Router,Audio,15,1000.69,Germany
+558,2023-08-09,Patricia Johnson,user989@outlook.com,Memory Card,Storage,34,704.2,Japan
+559,2023-05-22,John Martinez,user444@mail.com,SSD,Peripherals,450,1051.14,France
+560,2023-06-05,Sarah Gonzalez,user846@email.com,Webcam,Peripherals,,109.31,Canada
+561,2023-09-15,Michael Rodriguez,user751@yahoo.com,Mouse,Peripherals,23,778.62,India
+562,2023-05-14,Mary Jones,user824@email.com,Monitor,Peripherals,20,1854.97,China
+563,2023-08-12,James Davis,user367@company.com,Webcam,Computing,36,185.97,Canada
+564,2023-05-05,Lisa Williams,user55@mail.com,Keyboard,Computing,49,118.15,USA
+565,2023-02-24,Sarah Wilson,user63@gmail.com,Memory Card,Storage,14,1934.88,Canada
+566,2023-03-21,David Lopez,,Router,Accessories,409,501.94,UK
+567,2023-08-16,William Johnson,user241@mail.com,Hard Drive,Storage,40,53.1,Canada
+568,2023-03-29,Patricia Rodriguez,user103@email.com,Memory Card,Peripherals,7,304.85,France
+569,2023-01-06,John Hernandez,user930@outlook.com,Webcam,Audio,181,1011.38,Japan
+570,2023-09-20,Robert Williams,user733@mail.com,Hard Drive,Audio,42,1215.63,Canada
+571,2023-12-04,Mike Lopez,user633@mail.com,Laptop,Electronics,7,1361.85,Japan
+572,2023-05-02,William Williams,user945@gmail.com,Hard Drive,Electronics,29,1682.95,Canada
+573,2023-07-13,Robert Martinez,user696@outlook.com,Router,Accessories,13,-29.68,UK
+574,2023-01-03,Tom Martinez,user748@test.com,Webcam,Accessories,31,1800.51,Canada
+575,2023-11-17,Sarah Martinez,user121@company.com,Power Supply,Storage,19,1409.51,UK
+576,2023-05-28,Mary Brown,user409@email.com,Router,Electronics,17,-293.51,Germany
+577,2023-03-13,Jennifer Lopez,user64@yahoo.com,Power Supply,Storage,3,838.32,Australia
+578,2023-09-03,Davidx Lopez,user442@company.com,Monitor,Electronics,500,1721.99,USA
+579,2023-07-13,Tom Lopez,user919@email.com,SSD,Peripherals,4,30.0,India
+580,2023-10-02,Michael Smith,invalid579@,Webcam,Accessories,39,591.9,Australia
+581,2023-12-03,David Rodriguez,user920@mail.com,Router,Peripherals,19,1787.03,Japan
+582,2023-01-28,Tom Lopez,invalid581@,USB Cable,Accessories,8,292.5,Germany
+583,2023-08-21,John Davis,user308@mail.com,Laptop,Peripherals,2,98.39,Germany
+584,2023-09-30,David Smith,invalid583@,SSD,Peripherals,49,1246.85,India
+585,2023-01-30,James Miller,user961@email.com,Power Supply,Audio,11,1985.3,Germany
+586,,David Johnson,user585@company.com,Hard Drive,Peripherals,42,257.37,Australia
+587,2023-04-02,Johnx Davis,user570@yahoo.com,Power Supply,Electronics,21,523.43,France
+588,2023-04-27,Mike Wilson,user40@yahoo.com,Webcam,Storage,15,525.52,France
+866,2023-06-30,John Martinez,user116@email.com,Monitor,Peripherals,44,1752.95,Canada
+622,2023-06-21,William Hernandez,user32@yahoo.com,Hard Drive,Accessories,411,1434.38,Brazil
+591,2023-04-21,Mary Smith,user665@gmail.com,Monitor,Storage,36,251.27,Brazil
+592,2023-12-04,Anna Garcia,user250@outlook.com,SSD,Accessories,8,1915.64,India
+593,2023-09-16,Lisa Hernandez,user236@email.com,Keyboard,Storage,44,527.96,France
+594,2023-07-29,Mike Martinez,user185@company.com,,Electronics,46,261.53,USA
+595,,Sarah Williams,user433@outlook.com,Router,Storage,22,1187.04,Australia
+596,2023-02-07,Lisa Davis,user447@outlook.com,Router,Accessories,38,176.74,USA
+597,2023-11-29,Lisa Davis,user792@gmail.com,Webcam,Peripherals,34,859.11,Japan
+598,2023-03-15,Patricia Anderson,user589@email.com,SSD,Peripherals,32,584.07,France
+599,2023-04-29,Mike Johnson,user29@email.com,USB Cable,Storage,113,1896.28,India
+600,2023-08-21,Sarah Lopez,user443@company.com,Keyboard,Peripherals,23,452.66,UK
+601,2023-05-22,Patricia Rodriguez,user914@gmail.com,Router,Storage,43,1898.87,USA
+602,2023-04-23,David Davis,user290@yahoo.com,Mouse,Storage,1,1226.32,Canada
+705,2023-07-14,Emma Hernandez,user899@outlook.com,Hard Drive,Audio,26,597.88,Germany
+604,2023-05-28,Anna Garcia,user980@outlook.com,SSD,Audio,31,1206.11,Germany
+275,2023-07-29,Michael Garcia,user453@company.com,Laptop,Peripherals,41,825.52,Australia
+606,2023-11-17,Mary Martinez,invalid605@,Headphones,Electronics,23,1313.31,Brazil
+607,2023-03-22,Tom Wilson,user383@outlook.com,USB Cable,Audio,110,1007.98,China
+290,2023-04-28,Patrici Brown,user411@yahoo.com,Hard Drive,Electronics,46,39.34,Brazil
+609,2023-10-29,Emma Wilson,user525@test.com,Hard Drive,Computing,42,864.77,Germany
+610,2023-09-05,Patricia Rodriguez,user746@company.com,USB Cable,Audio,2,745.95,Australia
+611,2023-03-15,Sarah Johnson,user608@yahoo.com,Headphones,Storage,37,991.9,India
+612,2023-03-19,Patricia Martinez,user215@mail.com,Webcam,Storage,16,1033.72,UK
+613,2023-02-09,Michael Smith,user449@mail.com,Laptop,Computing,34,1098.7,India
+121,2023-05-31,William Hernandez,user578@test.com,Hard Drive,Storage,46,949.5,Germany
+615,2023-03-11,Patricia Wilson,user482@gmail.com,Laptop,Peripherals,7,131.6,China
+616,2023-11-22,Emma Garcia,user841@mail.com,Router,Peripherals,17,413.15,Australia
+617,2023-05-24,Mary Johnson,user393@outlook.com,Power Supply,Storage,40,344.52,Germany
+618,2023-11-11,Mike Davis,user54@yahoo.com,Webcam,Computing,33,792.56,India
+619,2023-09-25,Sarah Anderson,user649@mail.com,Keyboard,Computing,17,876.47,Japan
+620,2023-08-27,Lisa Lopez,user943@yahoo.com,Keyboard,Audio,24,-347.91,UK
+621,2023-09-15,Maryx Jones,invalid620@,Hard Drive,Peripherals,2,1994.49,China
+622,2023-11-28,Michaelx Johnson,user754@yahoo.com,Keyboard,Electronics,4,635.33,Brazil
+623,2023-12-02,John Garcia,user727@yahoo.com,Power Supply,Audio,43,1342.59,UK
+624,2023-03-17,Sarah Williams,user518@company.com,Router,Electronics,8,1395.62,Australia
+625,2023-02-16,Sarah Williams,invalid624@,Laptop,Accessories,47,1364.97,Germany
+626,2023-06-08,Patricia Jones,user232@mail.com,Monitor,Accessories,29,1161.61,Japan
+627,2023-11-20,Mike Smith,user583@yahoo.com,Headphones,Peripherals,19,1012.49,France
+628,2023-05-13,David Smith,user487@yahoo.com,SSD,Peripherals,3,724.18,USA
+629,2023-06-22,Sarah Williams,user191@mail.com,Power Supply,Computing,47,512.62,Japan
+630,2023-07-25,William Anderson,user111@company.com,Hard Drive,Storage,362,1197.73,Brazil
+631,2023-03-13,Lisa Gonzalez,user785@yahoo.com,Webcam,Computing,175,621.98,Canada
+632,2023-02-16,Mike Hernandez,invalid631@,Mouse,Computing,14,1664.38,Germany
+633,2023-03-07,William Williams,user691@test.com,Power Supply,Computing,43,451.17,Australia
+634,2023-07-05,Jennifer Smith,user662@yahoo.com,Monitor,Electronics,22,309.99,France
+635,2023-01-18,Tom Williams,user477@mail.com,Memory Card,Audio,1,1018.87,China
+670,2023-07-25,John Jones,user827@mail.com,USB Cable,Peripherals,35,365.89,India
+637,2023-12-12,John Garcia,user528@mail.com,Webcam,Computing,8,109.65,Australia
+638,2023-06-22,Michaelx Wilson,user458@outlook.com,Laptop,Storage,35,177.25,UK
+639,2023-09-10,David Garcia,user846@mail.com,USB Cable,Storage,24,1450.38,UK
+640,2023-02-10,Robert Lopez,user765@outlook.com,Router,Electronics,8,1989.89,Australia
+641,2023-05-05,John Garcia,user282@test.com,Keyboard,Peripherals,26,552.63,India
+642,2023-12-03,David Davis,user227@yahoo.com,,Peripherals,47,1179.95,Australia
+643,2023-10-13,,user456@yahoo.com,Router,Computing,44,1324.79,Australia
+644,2023-10-15,Sarah Brown,user769@outlook.com,Webcam,Electronics,40,1991.69,USA
+645,2023-09-09,Tom Anderson,user127@gmail.com,Monitor,Electronics,11,1958.0,Brazil
+646,2023-08-03,David Garcia,user704@test.com,SSD,Storage,26,1654.02,China
+647,2023-07-24,James Wilson,user930@gmail.com,Memory Card,Computing,41,1223.32,Brazil
+648,2023-07-29,Lisa Martinez,user94@outlook.com,Power Supply,Audio,13,744.44,Germany
+649,2023-04-13,David Johnson,user251@test.com,Monitor,Accessories,8,1745.45,Canada
+650,2023-02-05,,,USB Cable,Computing,27,1079.31,Australia
+651,2023-01-13,Jennifer Lopez,user743@mail.com,Headphones,Audio,29,300.51,France
+652,2023-02-27,Lisa Miller,user495@yahoo.com,SSD,Audio,46,527.4,France
+653,2023-08-19,Mary Jones,user296@gmail.com,SSD,Storage,46,955.82,China
+654,2023-12-22,Mary Jones,user872@yahoo.com,Keyboard,Storage,33,817.63,Australia
+655,2023-11-26,Jennifer Rodriguez,user497@test.com,USB Cable,Computing,1,457.4,Germany
+656,2023-03-03,Lisa Davis,user861@test.com,USB Cable,Accessories,3,665.74,UK
+657,2023-10-03,Michael Smith,user817@test.com,Memory Card,Accessories,12,1108.43,UK
+658,2023-02-02,Mike Rodriguez,user780@email.com,Mouse,Storage,41,889.38,China
+659,2023-04-21,Davidx Martinez,user454@mail.com,Power Supply,Audio,1,548.78,Canada
+660,2023-05-26,David Jones,user575@email.com,Webcam,Electronics,32,,Brazil
+661,2023-02-03,Robert Jones,user704@email.com,Monitor,Electronics,33,949.03,France
+662,2023-12-11,Mike Brown,user625@test.com,USB Cable,Computing,50,533.08,France
+663,2023-07-01,Lisa Davis,user6@mail.com,Laptop,Computing,30,-154.87,Germany
+664,2023-07-11,Tom Gonzalez,user817@yahoo.com,Webcam,Peripherals,21,1189.95,USA
+665,2023-12-28,David Martinez,invalid664@,USB Cable,Peripherals,31,655.85,India
+666,2023-10-29,Emma Rodriguez,user782@test.com,USB Cable,Peripherals,50,1425.69,Japan
+667,2023-08-17,Emma Williams,user204@test.com,Hard Drive,Peripherals,9,798.65,China
+668,2023-01-31,Jamesx Garcia,,SSD,Storage,41,193.37,Brazil
+669,2023-09-20,Sarah Martinez,user770@gmail.com,Headphones,Peripherals,48,371.53,Australia
+670,2023-12-21,To Anderson,,Laptop,Electronics,17,1537.88,Brazil
+671,2023-10-22,William Anderson,user152@yahoo.com,Mouse,Electronics,3,1909.77,Japan
+672,2023-12-03,David Williams,user223@mail.com,Keyboard,Computing,2,1482.43,India
+450,2023-04-16,Mary Wilson,user593@test.com,Keyboard,Accessories,39,836.1,Germany
+674,2023-07-04,James Johnson,,Headphones,Computing,24,873.96,France
+675,2023-11-30,Tom Anderson,user663@outlook.com,Monitor,Accessories,10,87.59,Australia
+676,2023-12-05,Mary Miller,user532@yahoo.com,Memory Card,Accessories,11,813.27,Japan
+677,2023-06-14,Johnx Garcia,user418@gmail.com,Power Supply,Audio,1,845.57,UK
+678,2023-08-01,James Davis,user319@company.com,Hard Drive,Accessories,40,990.68,Australia
+679,2023-03-08,Mike Brown,user290@email.com,Monitor,Peripherals,22,1185.66,Brazil
+680,2023-03-09,Lisa Hernandez,user766@mail.com,Laptop,Accessories,424,332.15,Japan
+493,2023-06-26,Jennifer Wilson,user465@email.com,Webcam,Electronics,33,1786.13,France
+682,2023-10-09,Sarah Hernandez,user801@outlook.com,Laptop,Storage,30,1428.26,Canada
+683,2023-08-12,Sarah Wilson,user907@email.com,Memory Card,Accessories,48,312.02,Brazil
+684,2023-07-05,Patricia Rodriguez,user651@test.com,Monitor,Audio,40,107.34,India
+685,2023-08-04,Anna Garcia,invalid684@,USB Cable,Audio,40,1512.79,Canada
+686,2023-05-05,Mike Hernandez,user359@gmail.com,Hard Drive,Accessories,48,419.6,Canada
+687,2023-01-06,James Jones,user238@test.com,Mouse,Storage,5,1442.81,France
+688,2023-05-11,Anna Miller,user814@company.com,Monitor,Storage,39,490.17,China
+689,2023-08-04,Sarah Wilson,user927@outlook.com,SSD,Computing,23,1613.92,Germany
+690,2023-08-11,Sarah Gonzalez,user580@company.com,Memory Card,Computing,42,243.77,Germany
+691,2023-11-06,Tom Lopez,user873@company.com,USB Cable,Electronics,41,1817.08,Germany
+692,,Sarah Jones,user870@outlook.com,Memory Card,Peripherals,18,921.83,France
+693,2023-10-13,James Hernandez,user836@yahoo.com,Mouse,Peripherals,15,1829.2,UK
+694,2023-09-12,Michael Miller,user346@mail.com,SSD,Accessories,8,1017.18,Brazil
+695,2023-04-02,Patricia Johnson,user898@test.com,Hard Drive,Accessories,26,1691.57,France
+696,2023-06-15,Ann Wilson,user507@yahoo.com,Monitor,Accessories,14,1929.54,Australia
+697,2023-10-12,Mary Brown,user643@email.com,Headphones,Audio,24,746.75,Germany
+698,2023-12-21,Jennifer Wilson,user132@gmail.com,USB Cable,Audio,39,1407.27,Brazil
+699,2023-05-18,John Davis,user977@yahoo.com,Webcam,Storage,31,1367.19,UK
+700,2023-05-10,Patricia Smith,user966@yahoo.com,Monitor,Audio,44,1598.85,Brazil
+701,2023-10-04,Mary Garcia,invalid700@,Power Supply,Electronics,5,1467.79,Germany
+702,2023-04-02,John Hernandez,user97@company.com,Memory Card,Computing,31,200.77,Japan
+703,2023-05-10,Mike Jones,user649@gmail.com,Mouse,Storage,4,752.56,Canada
+542,,David Smith,user72@yahoo.com,Power Supply,Computing,23,317.8,Japan
+705,2023-12-28,Michael Williams,user638@gmail.com,Mouse,Peripherals,44,1801.46,China
+706,2023-11-10,Anna Anderson,user967@gmail.com,Mouse,Peripherals,32,723.06,China
+707,2023-12-29,Mary Johnson,user934@email.com,Router,Storage,42,901.33,Germany
+708,2023-07-26,Sarahx Davis,user314@company.com,Hard Drive,Audio,3,1785.26,Australia
+709,2023-01-25,John Jones,user844@mail.com,Headphones,Audio,33,1822.22,UK
+710,2023-04-24,Sarah Lopez,user16@gmail.com,Monitor,Audio,16,668.19,Canada
+711,2023-07-10,Tom Smith,user265@company.com,Router,Audio,42,1383.66,India
+712,2023-04-08,Anna Jones,user713@mail.com,Memory Card,Audio,8,142.34,Brazil
+713,2023-05-12,Patricia Anderson,user877@email.com,Mouse,Computing,6,262.96,USA
+714,2023-04-28,Tom Williams,invalid713@,SSD,Computing,50,1535.91,Germany
+715,2023-01-23,Mike Garcia,user474@yahoo.com,Laptop,Computing,33,396.73,China
+452,2023-05-06,David Rodriguez,user115@test.com,USB Cable,Storage,47,295.54,UK
+717,,,user581@gmail.com,Memory Card,Electronics,42,1147.27,India
+718,2023-08-19,Emma Hernandez,user652@company.com,Keyboard,Computing,10,1926.45,India
+719,2023-07-08,Tom Gonzalez,user901@email.com,Headphones,Accessories,26,1469.56,China
+720,2023-06-22,Tom Williams,user196@email.com,Router,Audio,30,822.33,France
+721,2023-02-25,Anna Jones,user423@gmail.com,SSD,Storage,34,57.43,Germany
+722,2023-05-20,Robert Martinez,user821@yahoo.com,SSD,Computing,49,1866.71,Australia
+723,2023-01-19,Michael Johnson,,Laptop,Peripherals,23,433.89,UK
+724,2023-10-26,Anna Davis,user822@email.com,Keyboard,Accessories,40,1261.08,France
+725,2023-02-28,Mike Anderson,user391@company.com,Keyboard,Electronics,24,371.85,USA
+726,2023-10-18,Lisa Johnson,user308@test.com,Keyboard,Electronics,43,591.78,UK
+727,2023-09-11,,user174@outlook.com,Monitor,Storage,2,113.5,Germany
+728,2023-08-10,David Lopez,user341@email.com,Power Supply,Electronics,294,782.91,France
+729,2023-09-20,Michael Miller,user737@outlook.com,Webcam,Peripherals,43,644.04,Brazil
+730,,Michael Johnson,invalid729@,Monitor,Electronics,106,1818.73,UK
+731,2023-08-24,Lisa Gonzalez,invalid730@,Router,Electronics,6,,Germany
+732,2023-07-18,James Brown,user620@test.com,Hard Drive,Audio,4,168.32,Germany
+733,2023-10-22,Patricia Johnson,user330@mail.com,Keyboard,Computing,39,444.33,France
+734,2023-09-29,,user289@mail.com,Laptop,Electronics,4,169.1,China
+763,2023-06-13,William Anderson,user68@email.com,SSD,Computing,24,633.81,Germany
+736,2023-12-20,Anna Anderson,user996@company.com,Webcam,Computing,25,-431.68,Japan
+737,2023-03-18,John Miller,user608@yahoo.com,Laptop,Computing,13,614.01,Brazil
+738,2023-11-07,Tom Miller,user62@outlook.com,Mouse,Peripherals,10,1609.21,India
+739,2023-11-20,Robert Jones,user133@email.com,Router,Peripherals,24,45.24,Japan
+740,2023-06-17,William Wilson,user488@mail.com,SSD,Storage,9,1148.83,Germany
+741,2023-05-08,Ann Anderson,user639@outlook.com,Webcam,Computing,47,1557.09,France
+742,2023-01-31,Emmax Hernandez,user803@outlook.com,Webcam,Peripherals,42,1214.11,France
+743,2023-04-10,James Jones,user874@gmail.com,Monitor,Accessories,429,935.23,Canada
+744,2023-03-22,Michael Garcia,user724@email.com,Keyboard,Storage,8,959.43,Canada
+745,2023-10-09,Tom Hernandez,user779@gmail.com,SSD,Storage,33,272.41,UK
+746,2023-02-22,Patricia Brown,user84@company.com,Mouse,Computing,27,318.42,UK
+747,2023-03-01,Jennifer Jones,user25@gmail.com,Router,Accessories,49,1742.26,Brazil
+748,2023-11-21,John Rodriguez,user714@company.com,Laptop,Accessories,38,170.45,Japan
+749,2023-07-23,James Smith,user570@outlook.com,Keyboard,Accessories,13,247.14,France
+750,2023-11-30,Michael Miller,user110@test.com,Monitor,Accessories,20,1774.44,France
+751,2023-11-17,William Anderson,invalid750@,,Accessories,47,1968.62,Australia
+752,2023-09-03,David Gonzalez,user632@gmail.com,Laptop,Storage,240,769.03,Australia
+753,2023-07-08,Emma Miller,user670@gmail.com,Laptop,Electronics,14,1905.33,USA
+754,2023-03-31,,user891@email.com,Hard Drive,Peripherals,5,139.66,India
+510,2023-08-27,John Martinez,user898@outlook.com,Router,Computing,43,477.29,China
+756,2023-01-23,Jennifer Wilson,user238@test.com,Laptop,Peripherals,30,752.8,Japan
+757,2023-06-14,Lisa Miller,user356@mail.com,Memory Card,Computing,28,283.91,Japan
+758,2023-10-04,Mik Anderson,user614@outlook.com,Router,Accessories,14,1648.65,UK
+759,2023-09-24,John Jones,user233@test.com,SSD,Computing,24,1317.21,India
+760,2023-07-28,Sarah Brown,user917@mail.com,Laptop,Storage,5,1514.04,France
+761,2023-02-19,Emmax Smith,user697@gmail.com,Webcam,Electronics,26,,Australia
+762,2023-04-17,Mary Martinez,user696@company.com,Webcam,Peripherals,31,1082.64,UK
+763,2023-06-29,Robert Davis,user778@gmail.com,USB Cable,Electronics,46,765.9,Japan
+764,2023-01-18,James Gonzalez,user98@gmail.com,Power Supply,Audio,29,556.73,Australia
+765,2023-12-01,David Martinez,user463@outlook.com,Laptop,Peripherals,44,406.25,China
+766,2023-12-01,Michaelx Miller,user866@company.com,Webcam,Audio,11,1893.88,Australia
+509,2023-12-24,Patricia Rodriguez,user429@company.com,Headphones,Storage,6,721.71,India
+768,2023-03-12,Mike Johnson,user560@outlook.com,Webcam,Electronics,38,472.17,Canada
+769,2023-07-20,,user116@email.com,Power Supply,Storage,,1842.26,China
+770,2023-09-01,Emma Johnson,user880@mail.com,Memory Card,Accessories,49,1974.85,Australia
+771,2023-07-31,Lisa Brown,user44@mail.com,Headphones,Electronics,24,1735.2,Canada
+772,2023-09-18,Robert Wilson,user295@company.com,Headphones,Storage,6,1548.11,USA
+773,2023-08-26,William Garcia,user316@mail.com,USB Cable,Computing,45,1367.55,Australia
+774,2023-08-29,Patricia Davis,user65@outlook.com,Hard Drive,Peripherals,21,703.54,France
+775,2023-12-13,David Martinez,user912@mail.com,Router,Peripherals,46,1598.08,Australia
+776,2023-05-30,Emma Martinez,user664@mail.com,Monitor,Computing,37,516.9,UK
+777,2023-10-09,John Johnson,user466@email.com,Hard Drive,Storage,4,984.22,UK
+778,2023-03-03,Sarah Garcia,invalid777@,Mouse,Storage,7,417.74,Australia
+779,2023-11-16,David Miller,user770@outlook.com,SSD,Accessories,21,1933.14,India
+780,2023-03-24,Patricia Martinez,user98@yahoo.com,Monitor,Accessories,12,16.31,France
+781,2023-07-17,Emma Johnson,user154@test.com,Power Supply,Computing,14,1581.28,Brazil
+782,,Tom Wilson,user80@email.com,Memory Card,Computing,14,505.04,France
+783,2023-08-29,Robert Anderson,invalid782@,Laptop,Computing,2,1819.28,UK
+784,2023-05-18,David Davis,user530@email.com,Monitor,Electronics,49,325.92,Australia
+785,2023-02-10,David Davis,user892@yahoo.com,Hard Drive,Accessories,6,1568.37,Canada
+786,2023-08-05,Emma Smith,user69@mail.com,Keyboard,Storage,49,1071.98,Canada
+787,,Michael Jones,,Laptop,Computing,10,1221.85,Japan
+788,2023-05-06,Patricia Johnson,user44@gmail.com,Keyboard,Electronics,32,1087.52,India
+789,2023-11-28,Lisa Gonzalez,user770@outlook.com,Headphones,Accessories,3,741.33,France
+790,2023-07-15,Lisa Smith,invalid789@,Memory Card,Accessories,49,610.92,Germany
+791,2023-08-13,Tom Davis,user134@company.com,Monitor,Accessories,19,1819.69,India
+792,2023-09-20,John Anderson,invalid791@,Hard Drive,Storage,10,129.18,Brazil
+793,2023-01-13,Lisa Gonzalez,user377@gmail.com,Power Supply,Electronics,28,-118.14,Australia
+794,2023-03-20,Tom Garcia,user274@yahoo.com,Monitor,Electronics,15,1907.58,Germany
+795,2023-03-19,Mary Jones,user168@mail.com,Router,Computing,11,169.14,China
+796,2023-07-10,David Martinez,user339@test.com,USB Cable,Accessories,38,1191.76,Germany
+797,,Lisa Rodriguez,user53@email.com,Hard Drive,Electronics,15,1811.3,UK
+798,2023-07-31,Tom Martinez,user493@test.com,SSD,Electronics,10,674.23,Japan
+799,2023-09-09,Tom Martinez,user250@email.com,SSD,Accessories,6,1477.49,Canada
+800,2023-02-17,Michael Gonzalez,invalid799@,Laptop,Accessories,44,720.93,Australia
+801,2023-06-08,John Martinez,,,Accessories,32,1234.72,Brazil
+802,2023-03-12,Mary Wilson,user99@company.com,Router,Peripherals,43,910.49,Brazil
+803,2023-07-25,William Brown,user216@yahoo.com,Router,Accessories,8,260.96,UK
+804,2023-06-13,Patricia Davis,user966@test.com,Power Supply,Peripherals,31,787.68,Japan
+805,2023-05-10,Jennifer Davis,user884@outlook.com,SSD,Audio,21,1737.59,Canada
+803,2023-05-09,Anna Anderson,user246@email.com,Hard Drive,Accessories,50,,Japan
+807,2023-07-10,Sarah Davis,user152@outlook.com,Router,Audio,34,1228.33,India
+808,2023-01-21,Patricia Martinez,user46@outlook.com,Headphones,Storage,31,932.45,Australia
+809,2023-10-30,David Jones,user685@email.com,Hard Drive,Electronics,29,-476.6,UK
+810,2023-10-07,John Rodriguez,user807@outlook.com,Memory Card,Electronics,35,240.58,Germany
+811,2023-06-18,Robertx Brown,user492@gmail.com,Router,Audio,43,858.63,Canada
+812,2023-05-28,James Lopez,user895@gmail.com,Laptop,Accessories,49,235.61,China
+813,2023-10-01,Sarah Davis,user808@gmail.com,Headphones,Accessories,2,1939.15,UK
+814,2023-06-25,Jennifer Lopez,user647@outlook.com,Headphones,Computing,26,1278.6,Australia
+815,2023-04-27,William Anderson,user330@test.com,Laptop,Electronics,281,,Japan
+816,2023-01-04,Jennifer Davis,user575@mail.com,Keyboard,Computing,47,1623.55,Japan
+817,2023-08-06,Jennifer Johnson,user141@test.com,Headphones,Accessories,5,1001.59,France
+818,,Mike Lopez,user614@mail.com,Mouse,Electronics,21,432.5,UK
+819,2023-10-09,William Wilson,user892@test.com,USB Cable,Audio,49,1757.15,UK
+820,2023-01-27,Sara Martinez,user416@email.com,Keyboard,Storage,16,1300.49,Australia
+821,2023-01-09,Patricia Lopez,user699@email.com,Headphones,Electronics,37,383.22,Brazil
+822,2023-11-10,Emma Wilson,user605@company.com,Hard Drive,Peripherals,8,1214.46,USA
+823,2023-04-08,Patricia Williams,user991@test.com,Router,Electronics,3,274.59,Germany
+824,2023-01-02,Patricia Johnson,,Monitor,Computing,8,828.14,Brazil
+825,2023-04-14,Mike Brown,user970@test.com,Webcam,Peripherals,28,1778.98,USA
+826,2023-04-15,William Jones,user15@company.com,USB Cable,Electronics,42,1729.06,China
+827,2023-09-03,Williamx Williams,user972@email.com,Keyboard,Electronics,17,1320.0,France
+828,,William Johnson,user776@test.com,Power Supply,Storage,12,16.71,USA
+829,2023-10-11,Lisa Smith,user739@mail.com,Router,Peripherals,43,1132.4,UK
+830,2023-05-06,Jennifer Garcia,user505@yahoo.com,USB Cable,Electronics,9,417.87,India
+831,2023-02-22,James Davis,user380@gmail.com,Laptop,Storage,42,426.08,Japan
+832,2023-02-17,Michael Martinez,user46@company.com,USB Cable,Accessories,1,1984.59,India
+833,2023-09-15,William Martinez,user366@mail.com,Router,Accessories,41,393.16,Canada
+834,2023-04-02,Emma Brown,user232@email.com,Mouse,Audio,41,1671.15,India
+835,2023-03-23,John Williams,user915@company.com,Keyboard,Accessories,28,539.62,Brazil
+836,2023-09-29,William Martinez,user908@company.com,Power Supply,Storage,29,1591.49,France
+837,2023-01-11,David Miller,user596@gmail.com,Keyboard,Electronics,8,1302.81,Canada
+838,2023-04-29,Emma Anderson,user76@yahoo.com,Mouse,Peripherals,17,364.84,India
+839,2023-03-13,Emma Lopez,user74@company.com,USB Cable,Electronics,11,681.99,USA
+840,2023-12-07,Jennifer Gonzalez,user761@mail.com,Mouse,Electronics,7,1298.62,USA
+841,2023-11-06,Mike Garcia,user517@test.com,Hard Drive,Peripherals,10,958.79,China
+842,2023-03-19,Michael Jones,user481@gmail.com,Webcam,Electronics,43,697.25,Japan
+843,2023-05-21,Tom Miller,user276@email.com,SSD,Peripherals,11,93.33,USA
+844,2023-04-17,Mary Wilson,user18@mail.com,Memory Card,Storage,18,1731.85,France
+845,2023-10-12,Patricia Smith,user660@yahoo.com,Webcam,Computing,13,1061.36,UK
+846,2023-12-11,Patricia Miller,user586@test.com,Router,Peripherals,16,269.72,Brazil
+847,2023-05-09,Jennifer Smith,user400@yahoo.com,SSD,Peripherals,26,744.4,Brazil
+848,2023-01-12,Anna Miller,user526@email.com,USB Cable,Storage,215,1116.62,Brazil
+849,2023-05-22,Mike Davis,user349@gmail.com,Memory Card,Electronics,14,1532.44,Japan
+850,2023-10-28,Patricia Johnson,user105@gmail.com,Power Supply,Computing,8,405.25,Australia
+851,2023-09-10,Tom Hernandez,user876@gmail.com,Mouse,Storage,21,1921.87,India
+852,2023-09-26,John Anderson,user31@email.com,Headphones,Electronics,34,760.81,China
+853,2023-05-26,Mary Johnson,user904@email.com,Headphones,Peripherals,4,1618.94,Brazil
+854,2023-02-25,Emma Brown,user601@yahoo.com,Headphones,Accessories,14,156.27,China
+855,2023-02-09,William Smith,user533@email.com,Router,Electronics,50,1871.83,India
+856,2023-01-24,Sarah Johnson,user962@gmail.com,Laptop,Storage,26,1743.76,USA
+857,2023-02-07,Patricia Brown,user920@outlook.com,Headphones,Storage,7,854.7,Brazil
+858,2023-04-18,Jennifer Jones,user312@email.com,,Storage,22,1337.54,Brazil
+859,2023-07-28,Emma Hernandez,invalid858@,Webcam,Audio,4,1165.88,UK
+860,2023-04-04,Patricia Davis,user775@email.com,Power Supply,Audio,25,1662.26,Australia
+861,2023-12-13,Jennifer Davis,user803@outlook.com,Memory Card,Storage,7,1775.8,Australia
+862,2023-04-10,William Brown,user229@outlook.com,Headphones,Computing,4,1980.15,China
+863,2023-08-23,William Smith,user576@test.com,Power Supply,Accessories,24,1045.21,Brazil
+864,2023-05-26,William Garcia,user146@test.com,Headphones,Peripherals,10,1093.56,Canada
+865,2023-10-09,Tom Garcia,user16@email.com,Headphones,Electronics,10,634.25,Japan
+866,2023-05-09,Michael Jones,user792@outlook.com,Hard Drive,Audio,11,22.96,Brazil
+867,2023-07-19,John Johnson,user77@gmail.com,Power Supply,Peripherals,2,1060.35,Australia
+868,2023-11-19,Jennifer Lopez,user884@test.com,Power Supply,Computing,4,566.8,USA
+869,2023-11-03,Mike Smith,user413@mail.com,Memory Card,Accessories,36,989.27,China
+870,2023-03-24,William Martinez,invalid869@,Memory Card,Storage,13,1875.11,Japan
+871,2023-04-14,Tom Johnson,user210@mail.com,Keyboard,Audio,1,849.58,Brazil
+872,2023-08-28,Mary Garcia,user913@test.com,Hard Drive,Peripherals,11,290.29,India
+873,2023-02-18,David Smith,user105@company.com,Mouse,Accessories,32,381.43,USA
+874,2023-09-09,Mary Rodriguez,user532@company.com,USB Cable,Peripherals,47,1518.18,Germany
+875,2023-02-28,Mike Rodriguez,invalid874@,Webcam,Audio,38,811.53,UK
+876,2023-07-26,Anna Brown,user881@mail.com,,Electronics,43,1262.06,Japan
+877,2023-07-21,Robertx Garcia,user704@outlook.com,Keyboard,Audio,12,661.51,India
+878,2023-01-21,James Gonzalez,user555@outlook.com,Laptop,Accessories,22,1386.67,Germany
+879,2023-11-03,David Rodriguez,user621@outlook.com,Power Supply,Storage,6,1095.93,China
+880,2023-01-19,Anna Johnson,user412@company.com,Monitor,Storage,2,767.09,UK
+881,2023-11-18,Anna Davis,user878@email.com,Headphones,Storage,9,992.88,USA
+882,2023-12-15,Tom Hernandez,user54@test.com,Laptop,Audio,25,1374.37,Australia
+690,2023-05-24,Mike Gonzalez,user187@email.com,Power Supply,Computing,40,1271.56,Canada
+884,2023-05-18,Jennifer Wilson,user924@email.com,SSD,Computing,44,1525.38,China
+885,2023-07-19,Mary Williams,user228@outlook.com,Memory Card,Peripherals,33,744.77,USA
+886,2023-05-15,Jennifer Rodriguez,user792@test.com,Hard Drive,Accessories,,1756.72,Brazil
+887,2023-02-27,Mary Davis,user342@email.com,Laptop,Electronics,20,223.97,Japan
+888,2023-03-30,William Brown,user538@gmail.com,Headphones,Computing,40,1397.28,UK
+889,2023-02-14,Lisa Williams,user125@test.com,Webcam,Storage,9,-323.12,Germany
+890,2023-06-28,William Williams,user795@company.com,SSD,Storage,29,1726.56,Canada
+891,2023-06-22,William Hernandez,user433@outlook.com,SSD,Audio,33,1821.87,UK
+892,2023-06-20,Williamx Wilson,user655@yahoo.com,Monitor,Electronics,8,147.79,USA
+893,2023-09-25,Robert Miller,user311@outlook.com,USB Cable,Storage,46,1702.18,Germany
+894,2023-08-14,David Hernandez,user867@email.com,Router,Accessories,5,354.02,Brazil
+895,2023-03-10,Sarah Williams,user8@test.com,Mouse,Electronics,146,984.18,Germany
+896,2023-01-13,Michael Davis,user182@mail.com,SSD,Computing,24,279.98,Canada
+897,2023-06-16,Sarah Rodriguez,user392@test.com,Router,Electronics,12,1294.39,Canada
+898,2023-04-12,Patricia Lopez,user191@mail.com,SSD,Accessories,37,829.76,Canada
+899,2023-06-17,Mary Johnson,user243@yahoo.com,SSD,Audio,35,623.04,India
+900,2023-08-26,William Davis,user965@gmail.com,Hard Drive,Peripherals,32,369.12,China
+901,2023-10-26,Mike Martinez,invalid900@,Power Supply,Computing,47,1791.81,Japan
+902,2023-09-23,Mike Smith,user813@outlook.com,Router,Electronics,3,1217.09,China
+903,2023-10-19,Robert Brown,user684@email.com,Monitor,Audio,49,90.47,USA
+904,2023-07-18,Jennifer Martinez,user69@outlook.com,Keyboard,Accessories,6,1158.6,Australia
+905,2023-02-17,Anna Jones,user627@mail.com,Laptop,Storage,14,1221.31,UK
+906,2023-03-19,Sarah Brown,user984@company.com,Memory Card,Accessories,48,771.34,UK
+907,2023-03-03,John Davis,user542@mail.com,Monitor,Accessories,14,868.58,Japan
+908,,Robert Anderson,user154@mail.com,Keyboard,Electronics,385,289.82,Japan
+909,2023-06-17,Mike Martinez,user606@yahoo.com,SSD,Peripherals,5,12.46,Germany
+910,2023-06-26,Patricia Martinez,,Webcam,Electronics,23,780.86,Canada
+911,,William Lopez,,Laptop,Computing,31,130.01,Australia
+912,2023-02-13,Jenniferx Martinez,user666@gmail.com,Hard Drive,Accessories,42,,France
+61,2023-11-12,William Miller,user463@outlook.com,Hard Drive,Storage,44,577.24,Canada
+914,2023-02-24,Michael Jones,,Laptop,Electronics,3,1476.0,India
+915,2023-07-24,Sarah Davis,user530@gmail.com,Memory Card,Peripherals,2,692.01,USA
+916,2023-01-22,Sarah Brown,user993@gmail.com,Hard Drive,Peripherals,32,358.21,Germany
+579,2023-06-28,James Hernandez,user260@company.com,Mouse,Storage,,1745.61,Germany
+918,2023-08-14,Jennifer Miller,user362@email.com,Monitor,Accessories,3,835.46,UK
+919,2023-10-29,Sarah Gonzalez,user479@gmail.com,Laptop,Electronics,16,145.21,Australia
+920,2023-11-20,Mary Smith,user325@mail.com,Hard Drive,Storage,38,1645.21,India
+921,2023-09-10,Robert Johnson,user834@company.com,USB Cable,Audio,25,975.06,USA
+922,2023-05-08,Mike Gonzalez,user991@email.com,Power Supply,Peripherals,40,-151.37,France
+923,2023-12-05,Emma Davis,user865@yahoo.com,Headphones,Electronics,43,1259.26,UK
+924,2023-10-07,Michael Johnson,user586@email.com,Power Supply,Computing,6,1464.6,Brazil
+925,2023-05-29,James Smith,user951@company.com,Hard Drive,Storage,29,1048.67,Germany
+926,2023-09-17,William Smith,invalid925@,Headphones,Computing,12,179.4,Australia
+927,2023-12-09,Mike Rodriguez,user811@yahoo.com,Headphones,Storage,47,1998.11,China
+928,2023-01-23,Emma Lopez,user595@company.com,Headphones,Electronics,16,1788.59,Brazil
+929,2023-07-13,Michael Anderson,user687@test.com,Hard Drive,Audio,27,1223.55,India
+930,2023-11-10,David Davis,user157@email.com,Headphones,Accessories,38,819.2,Brazil
+931,,Michael Gonzalez,user514@yahoo.com,Headphones,Accessories,10,895.9,Australia
+932,,Sarah Jones,user918@mail.com,Monitor,Peripherals,41,1747.53,India
+933,2023-07-28,Lisa Williams,user570@email.com,SSD,Audio,18,531.74,Australia
+934,2023-01-17,Patricia Jones,user866@gmail.com,Router,Computing,5,524.8,Brazil
+935,2023-01-22,Williamx Lopez,user279@gmail.com,Headphones,Storage,15,1839.04,India
+936,2023-11-12,Mary Gonzalez,user714@email.com,Hard Drive,Storage,6,1958.0,USA
+937,2023-11-03,John Wilson,user714@company.com,Laptop,Peripherals,28,1666.72,Brazil
+938,2023-07-22,Lisa Brown,user528@email.com,SSD,Storage,4,1149.08,Canada
+939,2023-05-09,David Anderson,user805@test.com,Power Supply,Computing,21,38.57,France
+940,2023-09-08,Lisa Rodriguez,user316@mail.com,Monitor,Accessories,2,1566.64,France
+941,2023-03-08,Mike Gonzalez,invalid940@,SSD,Storage,4,,India
+942,2023-03-31,Mike Gonzalez,user711@test.com,Headphones,Accessories,25,569.05,UK
+943,2023-09-15,David Rodriguez,user7@mail.com,USB Cable,Electronics,26,1122.07,Germany
+944,2023-11-01,Lisa Davis,user280@company.com,Router,Computing,41,1463.59,Canada
+945,2023-04-28,William Davis,user748@company.com,USB Cable,Electronics,41,1896.5,Canada
+946,2023-10-13,Emma Rodriguez,user973@outlook.com,Memory Card,Computing,19,299.83,Germany
+947,2023-03-13,Mike Anderson,user630@mail.com,Webcam,Audio,6,802.31,Germany
+948,2023-11-25,Mike Davis,user552@company.com,Mouse,Computing,377,1217.41,India
+949,2023-05-11,Rober Brown,user737@email.com,Keyboard,Peripherals,15,-79.66,UK
+950,2023-07-22,James Jones,user177@outlook.com,Memory Card,Peripherals,35,729.65,UK
+951,2023-08-19,Jame Johnson,user686@outlook.com,Power Supply,Electronics,33,1082.34,India
+952,2023-08-06,James Rodriguez,user614@gmail.com,SSD,Computing,31,1365.24,France
+953,2023-02-15,Mary Rodriguez,user275@yahoo.com,USB Cable,Audio,34,215.37,UK
+954,2023-09-13,William Wilson,user177@email.com,Laptop,Audio,11,242.78,Canada
+955,2023-01-09,James Miller,invalid954@,Memory Card,Storage,44,32.3,UK
+956,2023-07-16,David Smith,user951@outlook.com,Memory Card,Electronics,31,1535.2,Brazil
+957,2023-06-08,Mary Garcia,invalid956@,Laptop,Computing,12,,France
+958,2023-10-29,Jennifer Johnson,invalid957@,Memory Card,Computing,1,748.23,UK
+959,2023-04-26,John Gonzalez,user838@email.com,Power Supply,Computing,24,865.49,Brazil
+960,2023-07-13,Mary Martinez,user804@gmail.com,USB Cable,Computing,41,1990.06,China
+961,2023-01-16,Mary Miller,invalid960@,Headphones,Electronics,2,1763.55,Japan
+962,2023-09-25,Jennifer Wilson,,USB Cable,Electronics,37,154.95,China
+963,2023-03-02,Anna Jones,user304@company.com,Mouse,Electronics,42,1221.02,Australia
+964,2023-05-17,Mike Martinez,user461@gmail.com,Hard Drive,Audio,9,1365.22,Japan
+965,2023-06-13,Jame Williams,user509@mail.com,,Storage,5,1411.21,Japan
+966,2023-08-24,Jennifer Williams,user516@yahoo.com,Power Supply,Peripherals,18,,UK
+967,2023-09-22,Patricia Jones,user430@gmail.com,USB Cable,Peripherals,,1886.51,USA
+968,2023-01-01,Jennifer Davis,user89@outlook.com,Mouse,Audio,15,886.77,Australia
+969,2023-08-25,Tom Martinez,,Hard Drive,Audio,33,1425.64,France
+970,2023-10-18,Tom Martinez,user353@yahoo.com,Hard Drive,Computing,47,1444.69,Canada
+971,2023-06-09,Sarah Brown,invalid970@,Laptop,Accessories,40,146.75,France
+972,2023-07-04,James Gonzalez,user156@company.com,Headphones,Peripherals,48,1100.43,France
+973,2023-09-15,David Williams,user817@test.com,Hard Drive,Computing,22,894.22,France
+974,2023-08-18,Lisa Johnson,user188@test.com,Power Supply,Electronics,50,1261.6,France
+975,2023-11-04,Emma Johnson,user520@company.com,Memory Card,Electronics,46,117.43,Canada
+976,,Lisa Anderson,user716@gmail.com,Laptop,Electronics,21,721.12,USA
+881,2023-12-25,Sarah Garcia,user188@outlook.com,Memory Card,Audio,41,881.74,USA
+978,2023-08-15,Jennifer Williams,user726@test.com,SSD,Audio,49,1965.31,France
+979,2023-06-05,John Brown,invalid978@,Laptop,Accessories,45,153.3,France
+980,2023-04-24,Lisa Anderson,user368@outlook.com,Monitor,Peripherals,3,128.06,China
+981,2023-11-26,,user931@mail.com,Mouse,Storage,17,490.86,China
+982,2023-03-06,Emma Hernandez,user716@outlook.com,Laptop,Electronics,49,662.9,Germany
+983,2023-01-06,Emma Miller,user293@gmail.com,Hard Drive,Accessories,43,307.41,Germany
+984,2023-02-05,,user659@company.com,Laptop,Peripherals,35,514.02,USA
+985,2023-02-15,Anna Brown,invalid984@,SSD,Computing,37,907.78,Australia
+986,2023-10-31,Michael Miller,user864@yahoo.com,Keyboard,Electronics,24,519.11,China
+987,2023-03-06,,user353@mail.com,Router,Storage,,344.81,Australia
+988,2023-06-30,James Gonzalez,user5@test.com,Mouse,Computing,28,1104.97,UK
+989,2023-10-19,Patricia Davis,user530@gmail.com,SSD,Accessories,45,1099.5,India
+990,2023-10-25,Mike Gonzalez,user888@gmail.com,USB Cable,Accessories,11,,Canada
+991,2023-10-02,William Wilson,user61@outlook.com,Hard Drive,Computing,47,1054.55,UK
+992,2023-07-04,Patricia Brown,user753@gmail.com,Memory Card,Accessories,46,271.09,China
+993,2023-03-07,Sarah Brown,user778@yahoo.com,Headphones,Peripherals,26,1651.51,Japan
+994,2023-08-14,Lisa Miller,user136@mail.com,Laptop,Audio,27,1956.78,UK
+995,2023-11-08,Mike Martinez,user805@gmail.com,Router,Storage,25,171.51,Germany
+996,2023-01-08,Lisa Miller,user862@company.com,Laptop,Computing,10,793.5,Japan
+997,2023-05-11,John Davis,user314@email.com,Router,Accessories,20,912.69,Canada
+998,2023-08-11,Sarah Johnson,user421@test.com,Router,Peripherals,21,1361.56,Brazil
+999,2023-10-01,Mary Hernandez,user152@test.com,Hard Drive,Audio,44,1123.81,Germany
+1000,2023-05-25,Mike Anderson,user231@yahoo.com,Monitor,Electronics,6,1340.24,China
