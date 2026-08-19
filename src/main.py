@@ -1,6 +1,7 @@
 import sys
 import pandas as pd
 import utils
+import os
 
 def data_report(df):
     print("\nSales Data Analysis")
@@ -48,8 +49,9 @@ df = utils.customer_normalize_email(df)
 df.fillna(value={"customer_name": "unknown"}, inplace=True)
 
 # handle missing order_date
-df['order_date'] = pd.to_datetime(df['order_date'], format='mixed')
-df.fillna(value={"order_date": "unknown"}, inplace=True)
+# Convert to datetime, coercing errors to NaT, then drop rows with NaT
+df['order_date'] = pd.to_datetime(df['order_date'], errors='coerce', format='mixed')
+df.dropna(subset=['order_date'], inplace=True)
 
 # fix unit price
 df = utils.fix_unit_price(df)
@@ -61,4 +63,38 @@ df = utils.normalize_country(df)
 # add a new columns to calculate total price
 df["revenue"] = df["quantity"] * df["unit_price"]
 
+# Generate sales report
+print("\nGenerating sales report...")
+total_orders = df['order_id'].nunique()
+total_revenue = df['revenue'].sum()
+avg_order_value = df['revenue'].mean()
+top_products = df.groupby('product')['revenue'].sum().nlargest(3)
+top_countries = df.groupby('country')['revenue'].sum().nlargest(3)
+monthly_revenue = df.groupby(df['order_date'].dt.month_name())['revenue'].sum()
 
+def format_currency(x):
+    return "${:,.2f}".format(x)
+
+os.makedirs('output', exist_ok=True)
+
+with open("output/report.txt", "w") as f:
+    f.write("Sales Report\n")
+    f.write("============\n\n")
+    f.write(f"Total Orders: {format_currency(total_orders)}\n")
+    f.write(f"Total Revenue: {format_currency(total_revenue)}\n")
+    f.write(f"Average Order Value: {format_currency(avg_order_value)}\n\n")
+    f.write("Top Products by Revenue:\n")
+    f.write(top_products.apply(format_currency).to_string() + "\n\n")
+    f.write("Top Countries by Revenue:\n")
+    f.write(top_countries.apply(format_currency).to_string() + "\n\n")
+    f.write("Monthly Revenue:\n")
+    f.write(monthly_revenue.apply(format_currency).to_string() + "\n")
+
+print("Report generated successfully in output/report.txt")
+
+print("\nGenerating cleaned data CSV...")
+
+# Save the cleaned data to a new CSV file
+df.to_csv("output/cleaned_data.csv", index=False)
+
+print("Cleaned data saved successfully in output/cleaned_data.csv")

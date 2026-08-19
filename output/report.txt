@@ -1,0 +1,33 @@
+Sales Report
+============
+
+Total Orders: $843.00
+Total Revenue: $20,718,156.26
+Average Order Value: $24,576.70
+
+Top Products by Revenue:
+product
+USB Cable    $2,278,405.88
+SSD          $1,958,413.42
+Router       $1,892,306.25
+
+Top Countries by Revenue:
+country
+India             $2,475,690.33
+United Kingdom    $2,466,572.54
+Canada            $2,247,932.25
+
+Monthly Revenue:
+order_date
+April        $1,272,012.08
+August       $2,169,426.27
+December     $2,078,090.03
+February     $1,497,871.25
+January      $1,726,936.41
+July         $1,382,968.46
+June         $1,425,223.58
+March        $1,814,057.45
+May          $1,772,575.22
+November     $1,616,292.42
+October      $2,047,548.80
+September    $1,915,154.29
