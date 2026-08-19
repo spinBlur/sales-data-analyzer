@@ -19,15 +19,15 @@ def data_report(df):
     print(f"Duplicate orders: {duplicate_order_id.sum()}")
 
 # Start
-# print('Fetching users...')
-# try:
-#     path = sys.argv[1:]
-#     url = path[0]
-# except IndexError:
-#     print("no argument recived as file address.\nexample: 'python main.py [file_path_address]'")
-#     sys.exit()
+print('Fetching users...')
+try:
+    path = sys.argv[1:]
+    url = path[0]
+except IndexError:
+    print("no argument recived as file address.\nexample: 'python src/main.py [file_path_address]'")
+    sys.exit()
 
-df = pd.read_csv("data/sample_data.csv")
+df = pd.read_csv(url, encoding='utf-8')
 data_report(df)
 
 # Remove invalid product
