@@ -31,3 +31,11 @@ September    $1,915,154.29
 October      $2,047,548.80
 November     $1,616,292.42
 December     $2,078,090.03
+
+Business Insights
+=================
+
+1. India is the top country by revenue, approximately %11 of total revenue.
+2. USB Cable is the best-selling product, approximately %10 of total revenue.
+3. The average order value of $24,576.70 indicates the typical spending per order.
+4. Monthly revenue trends show that August had the highest revenue, while April had the lowest.

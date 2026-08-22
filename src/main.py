@@ -1,7 +1,9 @@
-import sys
+import sys, math
 import pandas as pd
 import utils
 import os
+import matplotlib.pyplot as plt
+
 
 def data_report(df):
     print("\nSales Data Analysis")
@@ -70,8 +72,8 @@ print("\nGenerating sales report...")
 total_orders = df['order_id'].nunique()
 total_revenue = df['revenue'].sum()
 avg_order_value = total_revenue / total_orders
-top_products = df.groupby('product')['revenue'].sum().nlargest(3)
-top_countries = df.groupby('country')['revenue'].sum().nlargest(3)
+top_products = df.groupby('product')['revenue'].sum()
+top_countries = df.groupby('country')['revenue'].sum()
 # monthly_revenue = df.sort_values(by=["order_date"]).groupby(df['order_date'].dt.month_name())['revenue'].sum()
 month_name = df['order_date'].dt.month_name()
 monthly_revenue = df.groupby(month_name)['revenue'].sum()
@@ -92,11 +94,17 @@ with open("output/report.txt", "w") as f:
     f.write(f"Total Revenue: {format_currency(total_revenue)}\n")
     f.write(f"Average Order Value: {format_currency(avg_order_value)}\n\n")
     f.write("Top Products by Revenue:\n")
-    f.write(top_products.apply(format_currency).to_string() + "\n\n")
+    f.write(top_products.nlargest(3).apply(format_currency).to_string() + "\n\n")
     f.write("Top Countries by Revenue:\n")
-    f.write(top_countries.apply(format_currency).to_string() + "\n\n")
+    f.write(top_countries.nlargest(3).apply(format_currency).to_string() + "\n\n")
     f.write("Monthly Revenue:\n")
     f.write(orderd_monthly_revenue.apply(format_currency).to_string() + "\n")
+    f.write("\nBusiness Insights\n")
+    f.write("=================\n\n")
+    f.write(f"1. {top_countries.nlargest(1).index[0]} is the top country by revenue, approximately %{math.floor(top_countries.nlargest(1).iloc[0]*100/total_revenue)} of total revenue.\n")
+    f.write(f"2. {top_products.nlargest(1).index[0]} is the best-selling product, approximately %{math.floor(top_products.nlargest(1).iloc[0]*100/total_revenue)} of total revenue.\n")
+    f.write(f"3. The average order value of {format_currency(avg_order_value)} indicates the typical spending per order.\n")
+    f.write(f"4. Monthly revenue trends show that {orderd_monthly_revenue.idxmax()} had the highest revenue, while {orderd_monthly_revenue.idxmin()} had the lowest.\n")
 
 print("Report generated successfully in output/report.txt")
 
@@ -106,3 +114,13 @@ print("\nGenerating cleaned data CSV...")
 df.to_csv("output/cleaned_data.csv", index=False)
 
 print("Cleaned data saved successfully in output/cleaned_data.csv")
+
+top_countries.nlargest(5).plot.pie(y='country', legend=True, title='Top countries', figsize=(7, 5), ylabel='', xlabel='')
+plt.savefig('output/top_countries.png')
+
+plt.clf()
+top_products.nlargest(10).plot.bar(x='product', y='revenue', figsize=(10, 10))
+plt.savefig('output/top_products.png')
+
+orderd_monthly_revenue.plot(kind='bar', title='Monthly Revenue', ylabel='Revenue', xlabel='Month')
+plt.savefig('output/monthly_revenue.png')
