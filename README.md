@@ -29,14 +29,17 @@ python src/main.py data/sample_data.csv
 - The CSV should include (at minimum) these columns: `order_id`, `product`, `quantity`, `unit_price`, `customer_email`, `customer_name`, `order_date`, `country`.
 
 **What the tool does**
-- Loads the CSV with pandas and prints a short data summary.
+- Loads the CSV with pandas and prints a short data summary (missing values and duplicate orders).
 - Removes invalid products and out-of-range quantities (keeps 0 < quantity <= 100).
 - Drops duplicate or missing `order_id` rows.
-- Normalizes and validates customer emails (`src/utils.py`).
+- Normalizes and validates customer emails (`src/utils.py`) and records an `email_status` (`valid`/`invalid`/`missing`).
 - Fills missing `customer_name` and `country` values and normalizes country names.
 - Parses `order_date` to datetimes and drops invalid dates.
-- Fixes and fills `unit_price` values based on product mode where possible.
-- Adds a `revenue` column = `quantity * unit_price` and generates summary statistics (total orders, revenue, AOV, top products/countries, monthly revenue).
+- Fixes and fills `unit_price` values based on product mode where possible; removes negative or missing prices.
+- Adds a `revenue` column = `quantity * unit_price` and generates summary statistics:
+	- `Total Orders` (unique `order_id`), `Total Revenue`, and `Average Order Value` (computed as `Total Revenue / Total Orders`).
+	- `Top Products` and `Top Countries` by revenue (top 3 each).
+	- `Monthly Revenue` ordered by calendar month (January → December).
 
 **Key files**
 - `src/main.py` — main pipeline and report generation.
@@ -52,5 +55,10 @@ python src/main.py data/sample_data.csv
 - Add unit tests for `src/utils.py` and end-to-end tests for the pipeline.
 - Add logging and configurable output paths.
 
-**License**
-- n
+**Business Insights (examples the tool provides)**
+- **Total Revenue & Average Order Value:** overall revenue and AOV (Total Revenue ÷ Total Orders) to monitor business health.
+- **Top Products by Revenue:** the top 3 products driving revenue — useful for inventory and marketing prioritization.
+- **Top Countries by Revenue:** the top 3 countries by revenue to guide localization and shipping strategies.
+- **Monthly Revenue Trends:** calendar-ordered monthly revenue to identify seasonality and peak months.
+- **Data Quality & Email Health:** counts of missing/duplicate records removed and `email_status` breakdown (`valid`/`invalid`/`missing`) to assess customer contactability.
+

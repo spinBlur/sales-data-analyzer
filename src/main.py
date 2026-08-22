@@ -30,6 +30,8 @@ except IndexError:
 df = pd.read_csv(url, encoding='utf-8')
 data_report(df)
 
+print("clean data ...")
+
 # Remove invalid product
 df = df[df['product'].notna() & (df['product'] != '')]
 
@@ -67,10 +69,16 @@ df["revenue"] = df["quantity"] * df["unit_price"]
 print("\nGenerating sales report...")
 total_orders = df['order_id'].nunique()
 total_revenue = df['revenue'].sum()
-avg_order_value = df['revenue'].mean()
+avg_order_value = total_revenue / total_orders
 top_products = df.groupby('product')['revenue'].sum().nlargest(3)
 top_countries = df.groupby('country')['revenue'].sum().nlargest(3)
-monthly_revenue = df.groupby(df['order_date'].dt.month_name())['revenue'].sum()
+# monthly_revenue = df.sort_values(by=["order_date"]).groupby(df['order_date'].dt.month_name())['revenue'].sum()
+month_name = df['order_date'].dt.month_name()
+monthly_revenue = df.groupby(month_name)['revenue'].sum()
+month_order = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+orderd_monthly_revenue = monthly_revenue.reindex(month_order)
+
+
 
 def format_currency(x):
     return "${:,.2f}".format(x)
@@ -80,7 +88,7 @@ os.makedirs('output', exist_ok=True)
 with open("output/report.txt", "w") as f:
     f.write("Sales Report\n")
     f.write("============\n\n")
-    f.write(f"Total Orders: {format_currency(total_orders)}\n")
+    f.write(f"Total Orders: {total_orders}\n")
     f.write(f"Total Revenue: {format_currency(total_revenue)}\n")
     f.write(f"Average Order Value: {format_currency(avg_order_value)}\n\n")
     f.write("Top Products by Revenue:\n")
@@ -88,7 +96,7 @@ with open("output/report.txt", "w") as f:
     f.write("Top Countries by Revenue:\n")
     f.write(top_countries.apply(format_currency).to_string() + "\n\n")
     f.write("Monthly Revenue:\n")
-    f.write(monthly_revenue.apply(format_currency).to_string() + "\n")
+    f.write(orderd_monthly_revenue.apply(format_currency).to_string() + "\n")
 
 print("Report generated successfully in output/report.txt")
 
